@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
-import { PACKAGES, tNs, type PackageDef } from '@/lib/packages';
+import { PACKAGES, THEMES, tNs, type PackageDef } from '@/lib/packages';
 
 // Homepage package section. One package is FEATURED (the one we are selling
 // now — Winter at Kotli): a large card with a "now booking" badge and direct
@@ -258,15 +258,44 @@ export default function PackagesV2() {
           </div>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mt-12">
-          {/* With more than two packages the featured card spans the row and the rest sit in a row below. */}
-          <FeaturedCard pkg={featured} wide={others.length > 1} />
-          <div className={others.length > 1 ? 'lg:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8' : 'lg:col-span-5 flex flex-col gap-6 lg:gap-8'}>
-            {others.map((p, i) => (
-              <SideCard key={p.slug} pkg={p} index={i} />
-            ))}
+        {others.length > 1 ? (
+          <>
+            {/* The featured card spans the row; the rest follow grouped by theme. */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mt-12">
+              <FeaturedCard pkg={featured} wide />
+            </div>
+            {THEMES.map((theme) => {
+              const inTheme = others.filter((p) => p.theme === theme);
+              if (!inTheme.length) return null;
+              return (
+                <div key={theme} className="mt-14 md:mt-16">
+                  <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8 mb-6 pb-4" style={{ borderBottom: '1px solid rgba(28,26,21,0.12)' }}>
+                    <h3 className="font-display font-light text-[clamp(26px,2.6vw,36px)] leading-none" style={{ color: INK }}>
+                      {t(`themes.${theme}.title`)}
+                    </h3>
+                    <p className="font-serif italic text-[15px] leading-snug" style={{ color: 'rgba(28,26,21,0.55)' }}>
+                      {t(`themes.${theme}.text`)}
+                    </p>
+                  </div>
+                  <div className={`grid grid-cols-1 ${inTheme.length > 2 ? 'md:grid-cols-3' : 'md:grid-cols-2'} gap-6 lg:gap-8`}>
+                    {inTheme.map((p, i) => (
+                      <SideCard key={p.slug} pkg={p} index={i} />
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </>
+        ) : (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mt-12">
+            <FeaturedCard pkg={featured} wide={false} />
+            <div className="lg:col-span-5 flex flex-col gap-6 lg:gap-8">
+              {others.map((p, i) => (
+                <SideCard key={p.slug} pkg={p} index={i} />
+              ))}
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </section>
   );

@@ -532,6 +532,7 @@
       "packageOptions": [
         "Soil and Soul Istria",
         "Winter in Kotli",
+        "The Parenzana by Bike",
         "Istria on Foot",
         "Istrian Wine Journey",
         "Ihre Geschichte (individuell)",
@@ -758,14 +759,14 @@
           "priceNote": "Einführungspreis · Winter 2026/27"
         },
         "hiking": {
-          "badge": "All year",
+          "badge": "Spring and autumn",
           "name": "Istria on Foot",
-          "tagline": "Old railways, hilltop towns and a long table at the end.",
-          "length": "5 days · 4 nights",
+          "tagline": "Waterfalls, a mountain and an old railway.",
+          "length": "4 days · 3 nights",
           "group": "Groups of 10–34",
-          "price": "from €890",
+          "price": "Price on request",
           "bestFor": "Walking clubs · friends · active teams",
-          "intro": "Five days of guided walks from Kotli: the Glagolitic Alley from Roč to Hum, the old Parenzana railway below Motovun and the vineyards of the Mirna valley — with lunch wherever the walk ends."
+          "intro": "Four days of guided walks from Kotli: the seven waterfalls next to the village, Učka, the highest mountain in Istria, and a stretch of the old Parenzana railway — with a long table every night."
         },
         "wine": {
           "badge": "All year",
@@ -776,6 +777,16 @@
           "price": "from €1,190",
           "bestFor": "Wine clubs · gourmet groups · companies",
           "intro": "Five days among Istria's winemakers: Malvazija from four soils at Kozlović, Muškat and Teran in the Momjan hills, truffles, Chiavalon olive oil and a winemaker's dinner in Kotli. A driver every day, so everyone can taste."
+        },
+        "bike": {
+          "badge": "Spring – autumn",
+          "name": "The Parenzana by Bike",
+          "tagline": "Istria’s old railway, made to your level.",
+          "length": "4 days · 3 nights",
+          "group": "Couples, friends, groups",
+          "price": "Price on request",
+          "bestFor": "Cyclists · couples · active teams",
+          "intro": "The famous Parenzana, the old Trieste–Poreč railway, by normal bike or e-bike: tunnels, viaducts and hilltop towns, in stages made to your level, with a stone house in Kotli every night."
         }
       },
       "soon": {
@@ -783,6 +794,16 @@
         "title": "Rad und Wandern",
         "text": "Zwei aktive Programme aus demselben Dorf: tagsüber istrische Wege, abends der Tisch in der Konoba.",
         "cta": "Benachrichtigen"
+      },
+      "themes": {
+        "culinary": {
+          "title": "Kulinarik & Wein",
+          "text": "Trüffel, Malvazija, Olivenöl und die Familien dahinter."
+        },
+        "active": {
+          "title": "Aktiv",
+          "text": "Istrien mit dem Rad und zu Fuß, jeden Abend zurück ins Steinhaus."
+        }
       }
     },
     "stickyMobile": "Anfrage senden — Ab 590 €/Person",
@@ -1218,8 +1239,9 @@
           "values": {
             "soilAndSoul": "5 Tage · 4 Nächte",
             "winter": "3 Tage · 2 Nächte",
-            "hiking": "5 days · 4 nights",
-            "wine": "5 days · 4 nights"
+            "hiking": "4 days · 3 nights",
+            "wine": "5 days · 4 nights",
+            "bike": "4 days · 3 nights"
           }
         },
         {
@@ -1227,8 +1249,9 @@
           "values": {
             "soilAndSoul": "Das ganze Jahr",
             "winter": "November – März",
-            "hiking": "All year round",
-            "wine": "All year round"
+            "hiking": "Spring and autumn",
+            "wine": "All year round",
+            "bike": "Spring to autumn"
           }
         },
         {
@@ -1237,7 +1260,8 @@
             "soilAndSoul": "Gruppen von 10–34",
             "winter": "Gruppen ab 10, oder Paare und Einzelgäste am offenen Wochenende",
             "hiking": "Groups of 10–34",
-            "wine": "Groups of 10–34"
+            "wine": "Groups of 10–34",
+            "bike": "Couples, friends and groups"
           }
         },
         {
@@ -1245,8 +1269,9 @@
           "values": {
             "soilAndSoul": "Trüffeljagd mit der Familie Karlić + Kochkurs",
             "winter": "Mittagessen bei der Familie Karlić",
-            "hiking": "Lunch below Motovun",
-            "wine": "Tasting with the Karlić family"
+            "hiking": "—",
+            "wine": "Tasting with the Karlić family",
+            "bike": "—"
           }
         },
         {
@@ -1254,8 +1279,9 @@
           "values": {
             "soilAndSoul": "Kozlović; Roxanich im Paket Geist Istriens",
             "winter": "Kozlović",
-            "hiking": "Kozlović",
-            "wine": "Kozlović + two in Momjan"
+            "hiking": "—",
+            "wine": "Kozlović + two in Momjan",
+            "bike": "—"
           }
         },
         {
@@ -1264,7 +1290,8 @@
             "soilAndSoul": "Verkostung bei Chiavalon",
             "winter": "—",
             "hiking": "—",
-            "wine": "Chiavalon tasting"
+            "wine": "Chiavalon tasting",
+            "bike": "—"
           }
         },
         {
@@ -1273,7 +1300,8 @@
             "soilAndSoul": "Im Paket Geist Istriens",
             "winter": "—",
             "hiking": "—",
-            "wine": "—"
+            "wine": "—",
+            "bike": "—"
           }
         },
         {
@@ -1281,8 +1309,9 @@
           "values": {
             "soilAndSoul": "ab 1.090 €",
             "winter": "590 €",
-            "hiking": "from €890",
-            "wine": "from €1,190"
+            "hiking": "On request",
+            "wine": "from €1,190",
+            "bike": "On request"
           }
         }
       ]
@@ -1433,51 +1462,51 @@
   },
   "hiking": {
     "meta": {
-      "title": "Hiking in Istria — 5 Days on Foot from a Stone Village | Kotli Retreat",
-      "description": "5 days, 4 nights of guided walks through inland Istria: the Parenzana trail, the Glagolitic Alley to Hum, the Mirna valley and Motovun. Stone houses in Kotli, all meals included. Groups of 10–34."
+      "title": "Hiking in Istria — 4 Days from a Stone Village | Kotli Retreat",
+      "description": "4 days, 3 nights of walks from Kotli: the seven waterfalls next to the village, Učka, the highest mountain in Istria, and the old Parenzana railway. Stone houses and all meals."
     },
     "hero": {
       "title": "Istria on Foot",
-      "subtitle": "Five days of walking through the green heart of Istria",
-      "poetic": "Old railway lines, hilltop towns and a river that falls into stone basins — and a long table waiting at the end of every walk.",
-      "cta": "Choose a Date",
-      "ctaSecondary": "What's Included",
-      "days": "5",
+      "subtitle": "Waterfalls, a mountain and an old railway",
+      "poetic": "Seven waterfalls at the door, the view from Učka and the tunnels of the Parenzana — and a long table waiting at the end of every walk.",
+      "cta": "Send Inquiry",
+      "ctaSecondary": "What’s Included",
+      "days": "4",
       "daysLabel": "Days",
       "allInclusive": "ALL-INCLUSIVE",
-      "price": "From €890",
+      "price": "Price on request",
       "pricePer": "per person",
-      "people": "10 – 34 guests per group",
-      "season": "All year · best in spring and autumn",
+      "people": "Groups of 10–34",
+      "season": "Spring and autumn",
       "hooks": [
-        "Guided walks every day",
-        "The Parenzana trail",
-        "Glagolitic Alley to Hum",
-        "Lunch where the walk ends"
+        "Seven waterfalls next to Kotli",
+        "Učka, Istria’s highest mountain",
+        "The Parenzana on foot",
+        "A long table every night"
       ]
     },
     "agenda": {
       "label": "Day by Day",
-      "title": "Five days, four walks",
+      "title": "Four days, three walks",
       "dayLabel": "Day",
       "days": [
         {
           "number": "1",
           "theme": "Arrival",
-          "title": "Welcome to Kotli",
-          "narrative": "You arrive in a stone village on the Mirna, where the river drops into the round basins that gave Kotli its name. A first short walk along the water, then dinner on the terrace.",
+          "title": "The seven waterfalls next to Kotli",
+          "narrative": "You arrive in a stone village on the Mirna, and the first walk starts at the door: the route of the seven waterfalls, right next to Kotli.",
           "schedule": [
             {
-              "time": "15:00",
+              "time": "14:00",
               "text": "Check-in at the stone houses"
             },
             {
-              "time": "16:30",
-              "text": "Easy walk to the Kotli waterfalls and the old mill (1 h)"
+              "time": "15:30",
+              "text": "Guided walk on the seven waterfalls route"
             },
             {
               "time": "19:00",
-              "text": "Welcome dinner — Biska, Pršut, Istrian stew"
+              "text": "Welcome dinner"
             }
           ],
           "meals": [
@@ -1487,25 +1516,25 @@
         },
         {
           "number": "2",
-          "theme": "The Glagolitic Alley",
-          "title": "Roč to Hum on foot",
-          "narrative": "Seven kilometres between two walled towns, past eleven stone monuments to the old Glagolitic script. You finish in Hum, the smallest town in the world, with lunch in its konoba.",
+          "theme": "Učka",
+          "title": "Up to the highest point of Istria",
+          "narrative": "The big day: a guided hike in the Učka nature park toward Vojak, at 1,401 m the highest peak in Istria, with views over the peninsula and the Kvarner bay.",
           "schedule": [
             {
-              "time": "09:00",
-              "text": "Transfer to Roč, guided walk along the Glagolitic Alley (7 km, 2.5 h)"
+              "time": "08:30",
+              "text": "Transfer to Učka"
             },
             {
-              "time": "13:00",
-              "text": "Lunch in Hum with a Biska tasting"
+              "time": "09:30",
+              "text": "Guided hike in the Učka nature park"
             },
             {
-              "time": "16:00",
-              "text": "Back to Kotli, free afternoon"
+              "time": "13:30",
+              "text": "Lunch"
             },
             {
               "time": "19:30",
-              "text": "Dinner in the village"
+              "text": "Dinner in Kotli"
             }
           ],
           "meals": [
@@ -1518,50 +1547,20 @@
         {
           "number": "3",
           "theme": "The Parenzana",
-          "title": "The old railway to Motovun",
-          "narrative": "The narrow-gauge line that once ran from Trieste to Poreč is now a trail of viaducts and tunnels. You walk the stretch below Motovun, then climb into the town for the view over the truffle forests.",
+          "title": "The old railway on foot",
+          "narrative": "The narrow-gauge line that once ran from Trieste to Poreč is now a trail of tunnels and viaducts. You walk one of its stretches between the hilltop towns.",
           "schedule": [
             {
               "time": "09:00",
-              "text": "Guided walk on the Parenzana trail (12 km, mostly flat)"
+              "text": "Transfer to the Parenzana"
+            },
+            {
+              "time": "09:30",
+              "text": "Guided walk on the Parenzana trail"
             },
             {
               "time": "13:30",
-              "text": "Lunch below Motovun — fuži with truffles"
-            },
-            {
-              "time": "15:30",
-              "text": "Walk up into Motovun and around its walls"
-            },
-            {
-              "time": "19:30",
-              "text": "Dinner in the village"
-            }
-          ],
-          "meals": [
-            "Breakfast",
-            "Lunch",
-            "Dinner"
-          ],
-          "host": ""
-        },
-        {
-          "number": "4",
-          "theme": "Mirna Valley",
-          "title": "Vineyards and a winemaker's table",
-          "narrative": "A walk through the vineyards and oak woods of the Mirna valley that ends at the Kozlović winery, for a tasting of Malvazija and lunch with a view.",
-          "schedule": [
-            {
-              "time": "09:30",
-              "text": "Guided walk through the Mirna valley (10 km)"
-            },
-            {
-              "time": "13:00",
-              "text": "Tasting and lunch at the Kozlović winery"
-            },
-            {
-              "time": "16:00",
-              "text": "Back to Kotli, free afternoon by the pool or the fire"
+              "text": "Lunch"
             },
             {
               "time": "19:30",
@@ -1573,13 +1572,13 @@
             "Lunch",
             "Dinner"
           ],
-          "host": "Kozlović winery"
+          "host": ""
         },
         {
-          "number": "5",
+          "number": "4",
           "theme": "Farewell",
           "title": "A last morning by the river",
-          "narrative": "An early walk for those who want one, breakfast on the terrace and a small package of local food for the road.",
+          "narrative": "An early walk along the Mirna for those who want one, breakfast on the terrace, and the road home.",
           "schedule": [
             {
               "time": "08:00",
@@ -1608,22 +1607,22 @@
       "cards": [
         {
           "variant": "standard",
-          "badge": "All year",
+          "badge": "Spring and autumn",
           "name": "Istria on Foot",
-          "slogan": "Four guided walks, five long tables.",
-          "price": "from €890",
-          "info": "per person · 5 days / 4 nights",
+          "slogan": "Three guided walks, four long tables.",
+          "price": "Price on request",
+          "info": "per person · 4 days / 3 nights",
           "minNote": "Min. 10 guests",
           "includes": [
-            "4 nights in stone houses with pool & fireplace",
+            "3 nights in stone houses with pool & fireplace",
             "All meals + house wine",
-            "4 guided walks with a local guide",
-            "Glagolitic Alley, Roč to Hum",
-            "Parenzana trail and Motovun",
-            "Tasting and lunch at Kozlović winery",
-            "Daily transport to every trailhead"
+            "3 guided walks with a local guide",
+            "The seven waterfalls next to Kotli",
+            "Učka nature park",
+            "The Parenzana trail",
+            "Transport to every trailhead"
           ],
-          "cta": "Reserve your date",
+          "cta": "Send inquiry",
           "featured": true
         },
         {
@@ -1635,7 +1634,7 @@
           "info": "based on Istria on Foot",
           "minNote": "Min. 10 guests",
           "steps": [
-            "Tell us who's coming and how far you like to walk",
+            "Tell us who’s coming and how far you like to walk",
             "We adapt the routes and the days",
             "You walk, we carry the rest"
           ],
@@ -1643,32 +1642,30 @@
             "Walking club",
             "Team building",
             "Gentle walks",
-            "Longer routes",
-            "Own transport"
+            "Longer routes"
           ],
           "cta": "Start the conversation",
           "featured": false
         }
       ],
-      "footerNote": "Prices per person. Own arrival to the accommodation — flight not included. Walks are 7–12 km on easy to moderate paths; we adapt them to the group."
+      "footerNote": "Prices per person. Own arrival to Kotli. We adapt the walks to the group."
     },
     "includes": {
-      "label": "What's Included",
+      "label": "What’s Included",
       "title": "All-inclusive from the first walk to the last",
-      "subtitle": "Guided walks, meals, house wine and daily transport are covered for all five days. What isn't included is listed below.",
+      "subtitle": "Guided walks, meals, house wine and transport to every trailhead. What isn’t included is listed below.",
       "yesTitle": "Included",
-      "yesSubtitle": "Everything in Istria on Foot (from €890)",
+      "yesSubtitle": "Everything in Istria on Foot",
       "noTitle": "Not Included",
       "noSubtitle": "Please arrange yourself",
       "yes": [
-        "4 nights in stone houses (80–140 m²) with pool & fireplace",
+        "3 nights in stone houses (80–140 m²) with pool & fireplace",
         "All meals: breakfast, lunch, dinner + house wine and water",
-        "4 guided walks with a local guide",
-        "Glagolitic Alley from Roč to Hum + lunch in Hum",
-        "Parenzana trail + Motovun",
-        "Tasting and lunch at Kozlović winery",
-        "Daily transport to every trailhead and back",
-        "Farewell package of local food"
+        "3 guided walks with a local guide",
+        "The seven waterfalls route next to Kotli",
+        "Učka nature park",
+        "The Parenzana trail",
+        "Transport to every trailhead and back"
       ],
       "no": [
         "Travel to Kotli (car, flight, train)",
@@ -1680,8 +1677,8 @@
     "accommodation": {
       "label": "Your Base",
       "title": "Stone Houses in Kotli",
-      "subtitle": "A restored stone village on the Mirna, with trails starting at the door.",
-      "intro": "Kotli is a tiny stone village in the heart of Istria, where the Mirna river cascades into the basin-shaped hollows that gave the place its name. After a day on the trails you come back to your own stone house, a pool in summer and a fire in winter.",
+      "subtitle": "A restored stone village on the Mirna, with the first trail starting at the door.",
+      "intro": "Kotli is a tiny stone village in the heart of Istria, where the Mirna river cascades into the basin-shaped hollows that gave the place its name. After a day on the trails you come back to your own stone house, a pool in summer and a fire in the cooler months.",
       "features": [
         {
           "icon": "house",
@@ -1711,23 +1708,23 @@
       "points": [
         {
           "title": "Trails from the Door",
-          "text": "The Mirna, the waterfalls and the old mill are a few steps from your house. Some days the walk starts right in the village."
+          "text": "The seven waterfalls route starts next to Kotli. The first walk needs no transfer at all."
         },
         {
-          "title": "Stories in Stone",
-          "text": "The Glagolitic Alley and the walled towns of Roč and Hum: a thousand years of history on a seven-kilometre path."
+          "title": "The Highest Point",
+          "text": "Učka rises straight above the sea. From its top, Vojak at 1,401 m, you see most of Istria."
         },
         {
           "title": "An Old Railway",
           "text": "The Parenzana once carried trains from Trieste to Poreč. Today its viaducts and tunnels carry walkers and cyclists."
         },
         {
-          "title": "Lunch Where You Finish",
-          "text": "Every walk ends at a table: a konoba in Hum, truffles below Motovun, Malvazija at Kozlović."
+          "title": "A Long Table Every Night",
+          "text": "Every walking day ends in Kotli, with dinner and house wine."
         },
         {
           "title": "Paced for the Group",
-          "text": "Routes of 7–12 km on easy to moderate paths. We shorten, lengthen or swap them to suit who's coming."
+          "text": "We shorten, lengthen or swap the walks to suit who’s coming."
         }
       ]
     },
@@ -1737,31 +1734,31 @@
       "items": [
         {
           "q": "How fit do we need to be?",
-          "a": "The walks are 7–12 km a day on easy to moderate paths with some climbs. Anyone who walks regularly will be fine. We can shorten any route or add an easier option."
+          "a": "Anyone who walks regularly will be fine. Učka is the longest day; we can shorten any route or add an easier option."
         },
         {
           "q": "Is there a guide?",
-          "a": "Yes. A local guide walks with you every day, tells the stories along the way and knows where to stop."
+          "a": "Yes. A local guide walks with you on every walk."
         },
         {
           "q": "When is the best time?",
-          "a": "Spring (March–June) and autumn (September–November) are ideal. Summer walks start early to avoid the heat, and winter days are cool and clear."
+          "a": "Spring and autumn. Summer walks start early to avoid the heat."
         },
         {
           "q": "What if it rains?",
-          "a": "We move the walk to another day or swap it for a shorter route, a winery or a visit to a hilltop town."
+          "a": "We move the walk to another day or swap it for a shorter route, a winery or a hilltop town."
         },
         {
           "q": "Do we need a car?",
-          "a": "No. Daily transport to every trailhead and back to Kotli is included. You only need to get to Kotli."
+          "a": "No. Transport to every trailhead and back to Kotli is included. You only need to get to Kotli."
         },
         {
           "q": "How big must the group be?",
-          "a": "From 10 to 34 guests. For smaller groups, write to us and we'll see what we can do."
+          "a": "From 10 to 34 guests. For smaller groups, write to us and we’ll see what we can do."
         }
       ]
     },
-    "stickyMobile": "Send Inquiry — From €890/person"
+    "stickyMobile": "Send Inquiry — Istria on Foot"
   },
   "wine": {
     "meta": {
@@ -2093,5 +2090,304 @@
       ]
     },
     "stickyMobile": "Send Inquiry — From €1,190/person"
+  },
+  "bike": {
+    "meta": {
+      "title": "The Parenzana by Bike — Istria’s Old Railway, Made to Your Level | Kotli Retreat",
+      "description": "Cycle the Parenzana, the old Trieste–Poreč railway, from a stone village in inland Istria. Normal bike or e-bike, stages made to your level, a stone house and a long table every night."
+    },
+    "hero": {
+      "title": "The Parenzana by Bike",
+      "subtitle": "Istria’s old railway, at your own pace",
+      "poetic": "Tunnels, viaducts and hilltop towns on the line that once ran from Trieste to Poreč — and a stone house waiting at the end of every stage.",
+      "cta": "Plan Your Ride",
+      "ctaSecondary": "What’s Included",
+      "days": "4",
+      "daysLabel": "Days",
+      "allInclusive": "MADE TO YOUR LEVEL",
+      "price": "Price on request",
+      "pricePer": "tailored to your group",
+      "people": "Couples, friends and groups",
+      "season": "Spring to autumn",
+      "hooks": [
+        "Normal bike or e-bike",
+        "Stages made to your level",
+        "Tunnels, viaducts, hilltop towns",
+        "A stone house every night"
+      ]
+    },
+    "agenda": {
+      "label": "Day by Day",
+      "title": "Four days on the old railway",
+      "dayLabel": "Day",
+      "days": [
+        {
+          "number": "1",
+          "theme": "Arrival",
+          "title": "Welcome to Kotli",
+          "narrative": "You arrive in a stone village on the Mirna. Your bikes are fitted and ready — normal or electric — and a short first ride along the river shows you what they can do.",
+          "schedule": [
+            {
+              "time": "15:00",
+              "text": "Check-in at the stone houses"
+            },
+            {
+              "time": "16:30",
+              "text": "Bike fitting and a short ride along the Mirna"
+            },
+            {
+              "time": "19:00",
+              "text": "Welcome dinner"
+            }
+          ],
+          "meals": [
+            "Dinner"
+          ],
+          "host": ""
+        },
+        {
+          "number": "2",
+          "theme": "The Parenzana",
+          "title": "Tunnels and viaducts between the hilltop towns",
+          "narrative": "The most famous stretch of the old line: through the tunnels and over the viaducts between Grožnjan, Livade and Motovun. How far you ride depends on the level you choose.",
+          "schedule": [
+            {
+              "time": "09:00",
+              "text": "Transfer to the start of the stage"
+            },
+            {
+              "time": "09:30",
+              "text": "Ride on the Parenzana — distance by level"
+            },
+            {
+              "time": "13:00",
+              "text": "Lunch on the way"
+            },
+            {
+              "time": "19:30",
+              "text": "Dinner in Kotli"
+            }
+          ],
+          "meals": [
+            "Breakfast",
+            "Lunch",
+            "Dinner"
+          ],
+          "host": ""
+        },
+        {
+          "number": "3",
+          "theme": "Your Stage",
+          "title": "A second stage, chosen for your level",
+          "narrative": "A shorter ride with more time in the towns, or a long day toward the coast at Poreč, where the railway ended. We plan it with you before you arrive.",
+          "schedule": [
+            {
+              "time": "09:00",
+              "text": "Transfer to the start of the stage"
+            },
+            {
+              "time": "09:30",
+              "text": "Second stage — distance by level"
+            },
+            {
+              "time": "13:00",
+              "text": "Lunch on the way"
+            },
+            {
+              "time": "19:30",
+              "text": "Farewell dinner"
+            }
+          ],
+          "meals": [
+            "Breakfast",
+            "Lunch",
+            "Dinner"
+          ],
+          "host": ""
+        },
+        {
+          "number": "4",
+          "theme": "Farewell",
+          "title": "A last morning by the river",
+          "narrative": "Breakfast on the terrace, the bikes go back, and you take the road home.",
+          "schedule": [
+            {
+              "time": "09:00",
+              "text": "Breakfast on the terrace"
+            },
+            {
+              "time": "11:00",
+              "text": "Check-out"
+            }
+          ],
+          "meals": [
+            "Breakfast"
+          ],
+          "host": ""
+        }
+      ]
+    },
+    "pricing": {
+      "label": "Choose Your Level",
+      "title": "One route, three ways to ride it",
+      "subtitle": "",
+      "cards": [
+        {
+          "variant": "standard",
+          "badge": "Relaxed",
+          "name": "Easy Rider",
+          "slogan": "Short stages, more time in the towns.",
+          "price": "Price on request",
+          "info": "per person · 4 days / 3 nights",
+          "minNote": "E-bike recommended",
+          "includes": [
+            "Shorter daily stages",
+            "Mostly flat and downhill stretches",
+            "Long stops in Grožnjan and Motovun",
+            "Transfers to and from every stage"
+          ],
+          "cta": "Ask about this level",
+          "featured": false
+        },
+        {
+          "variant": "standard",
+          "badge": "Most popular",
+          "name": "The Classic",
+          "slogan": "The Croatian Parenzana, in two stages.",
+          "price": "Price on request",
+          "info": "per person · 4 days / 3 nights",
+          "minNote": "Normal bike or e-bike",
+          "includes": [
+            "Two full days on the route",
+            "Tunnels and viaducts of the Croatian section",
+            "Lunch on the way",
+            "Transfers to and from every stage"
+          ],
+          "cta": "Ask about this level",
+          "featured": true
+        },
+        {
+          "variant": "standard",
+          "badge": "Sport",
+          "name": "End to End",
+          "slogan": "Long days in the saddle, all the way to the sea.",
+          "price": "Price on request",
+          "info": "per person · 4 days / 3 nights",
+          "minNote": "For regular cyclists",
+          "includes": [
+            "Long daily stages",
+            "The route toward the coast at Poreč",
+            "Normal bike or e-bike",
+            "Transfers to and from every stage"
+          ],
+          "cta": "Ask about this level",
+          "featured": false
+        }
+      ],
+      "footerNote": "Every ride is planned for your group: tell us how far you like to ride and whether you want a normal bike or an e-bike. Own arrival to Kotli."
+    },
+    "includes": {
+      "label": "What’s Included",
+      "title": "You ride, we handle the rest",
+      "subtitle": "The house, the meals, the bikes and the transfers to every stage. What isn’t included is listed below.",
+      "yesTitle": "Included",
+      "yesSubtitle": "In every level",
+      "noTitle": "Not Included",
+      "noSubtitle": "Please arrange yourself",
+      "yes": [
+        "3 nights in stone houses (80–140 m²) with pool & fireplace",
+        "Breakfast, lunch and dinner + house wine and water",
+        "Normal bike or e-bike, fitted to you",
+        "Route planned for your level",
+        "Transfers to the start of each stage and back to Kotli"
+      ],
+      "no": [
+        "Travel to Kotli (car, flight, train)",
+        "Cycling clothes and helmet",
+        "Travel cancellation insurance (recommended)",
+        "Personal expenses and gratuities"
+      ]
+    },
+    "accommodation": {
+      "label": "Your Base",
+      "title": "Stone Houses in Kotli",
+      "subtitle": "A restored stone village on the Mirna, a short drive from the Parenzana.",
+      "intro": "Kotli is a tiny stone village in the heart of Istria, where the Mirna river cascades into the basin-shaped hollows that gave the place its name. After a day on the bike you come back to your own stone house, a pool in summer and a fire in the cooler months.",
+      "features": [
+        {
+          "icon": "house",
+          "title": "8 Stone Houses",
+          "text": "80–140 m² houses with living room, kitchen, bedroom and bathroom. For 2–5 guests. Fireplace, Wi-Fi, private parking."
+        },
+        {
+          "icon": "fire",
+          "title": "Pool and Fireplace",
+          "text": "A pool for summer evenings and a fireplace in every house for the cooler months."
+        },
+        {
+          "icon": "pet",
+          "title": "Dogs Welcome",
+          "text": "Dogs are welcome in the houses (€10/day)."
+        },
+        {
+          "icon": "location",
+          "title": "Getting There",
+          "text": "Pula Airport 1h · Trieste 1.5h · Ljubljana 2h · Munich 5h · Vienna 5h. Airport transfers on request."
+        }
+      ]
+    },
+    "why": {
+      "label": "Why the Parenzana",
+      "title": "A railway turned into a trail",
+      "points": [
+        {
+          "title": "An Old Railway",
+          "text": "From 1902 to 1935 a narrow-gauge train ran 123 km from Trieste to Poreč. Today the line is a trail through Italy, Slovenia and Croatia."
+        },
+        {
+          "title": "Tunnels and Viaducts",
+          "text": "The line was built for a small steam train, so the climbs are gentle and the views open up from the viaducts."
+        },
+        {
+          "title": "Made to Your Level",
+          "text": "Short and easy, the classic stretch, or long days toward the sea. We plan the stages around your group."
+        },
+        {
+          "title": "Normal or Electric",
+          "text": "Choose a normal bike or an e-bike. With an e-bike anyone can ride the hills."
+        },
+        {
+          "title": "Back to a Stone House",
+          "text": "Every evening ends in Kotli, with dinner at a long table and a house of your own."
+        }
+      ]
+    },
+    "faq": {
+      "label": "FAQ",
+      "title": "Questions about cycling the Parenzana",
+      "items": [
+        {
+          "q": "How fit do we need to be?",
+          "a": "That depends on the level you choose. With an e-bike and the relaxed level, anyone who rides a bike now and then will be fine."
+        },
+        {
+          "q": "Normal bike or e-bike?",
+          "a": "Both are available. Tell us when you book and we’ll have the right bikes ready."
+        },
+        {
+          "q": "What is the trail like?",
+          "a": "Mostly gravel and packed earth on the old railway bed, with gentle climbs and unlit tunnels. A bike light is a good idea."
+        },
+        {
+          "q": "Can couples book, or only groups?",
+          "a": "Both. Write to us with your dates and your group, and we’ll plan the ride."
+        },
+        {
+          "q": "What if it rains?",
+          "a": "We move the stage to another day or swap it for a shorter ride, a winery or a hilltop town."
+        }
+      ]
+    },
+    "stickyMobile": "Plan Your Ride — Send Inquiry"
   }
 }

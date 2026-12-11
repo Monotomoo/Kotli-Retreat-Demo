@@ -2,9 +2,9 @@
 
 import { useTranslations, useLocale } from 'next-intl';
 import { usePathname, useRouter } from '@/i18n/navigation';
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { PACKAGES } from '@/lib/packages';
+import { PACKAGES, THEMES } from '@/lib/packages';
 
 // V2 — Editorial masthead with visible numbered nav + scroll-spy.
 // Desktop: wordmark · centered links · languages + CTA. Mobile: burger → ink overlay.
@@ -49,7 +49,10 @@ export default function HeaderV2() {
 
   // Site pages. A package page (/soil-and-soul, …) counts as "Packages".
   const tCards = useTranslations('home.packages.cards');
-  const packageLinks = PACKAGES.map((p) => ({
+  const tThemes = useTranslations('home.packages.themes');
+  // Grouped by theme (menu order); the heading shows above the first package of each theme.
+  const packageLinks = THEMES.flatMap((theme) => PACKAGES.filter((p) => p.theme === theme)).map((p, i, all) => ({
+    group: i === 0 || all[i - 1].theme !== p.theme ? tThemes(`${p.theme}.title`) : undefined,
     href: `/${p.slug}`,
     label: tCards(`${p.cardKey}.name`),
     meta: `${tCards(`${p.cardKey}.length`)} · ${tCards(`${p.cardKey}.price`)}`,
@@ -162,8 +165,13 @@ export default function HeaderV2() {
                       style={{ backgroundColor: INK, border: '1px solid rgba(211,183,135,0.22)' }}
                     >
                       {item.children.map((c, j) => (
+                        <Fragment key={c.href}>
+                        {c.group && (
+                          <div className={`px-4 pb-1 text-[9px] uppercase tracking-[3px] font-semibold ${j > 0 ? 'pt-4 mt-1 border-t' : 'pt-2'}`} style={{ color: BRASS_LIGHT, borderColor: 'rgba(246,243,236,0.08)' }}>
+                            {c.group}
+                          </div>
+                        )}
                         <button
-                          key={c.href}
                           onClick={() => goTo(c.href)}
                           className="w-full flex items-baseline gap-3 text-left px-4 py-3 rounded-[4px] cursor-pointer bg-transparent border-none transition-colors duration-200 hover:bg-[#f6f3ec]/[0.06]"
                         >
@@ -179,6 +187,7 @@ export default function HeaderV2() {
                             </span>
                           </span>
                         </button>
+                        </Fragment>
                       ))}
                       <button
                         onClick={() => goTo('/packages')}
@@ -296,8 +305,13 @@ export default function HeaderV2() {
                 {item.children && (
                   <div className="pl-10 pb-2">
                     {item.children.map((c) => (
+                      <Fragment key={c.href}>
+                      {c.group && (
+                        <span className="block pt-3 pb-1 text-[9px] uppercase tracking-[3px] font-semibold" style={{ color: BRASS_LIGHT }}>
+                          {c.group}
+                        </span>
+                      )}
                       <button
-                        key={c.href}
                         onClick={() => goTo(c.href)}
                         className="block w-full text-left py-2 cursor-pointer bg-transparent border-none"
                       >
@@ -308,6 +322,7 @@ export default function HeaderV2() {
                           {c.meta}
                         </span>
                       </button>
+                      </Fragment>
                     ))}
                   </div>
                 )}

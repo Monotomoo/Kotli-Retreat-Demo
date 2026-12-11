@@ -2,8 +2,15 @@
 // /<slug> (/de/<slug>, …) and is rendered from the message namespace `ns`,
 // which has the same shape for every package: meta, hero, agenda, pricing,
 // includes. Soil and Soul predates the registry, so its namespace is the root.
+/** Package themes, in menu order. A third one (wellbeing) is added here once it has a partner. */
+export const THEMES = ['culinary', 'active'] as const;
+export type Theme = (typeof THEMES)[number];
+
 export interface PackageDef {
   slug: string;
+  theme: Theme; // groups the package in the menu and on the homepage (home.packages.themes.<theme>)
+  /** content not final yet: shows a "preview" note on the page */
+  draft?: boolean;
   ns: string; // '' = root namespace (hero, agenda, …)
   cardKey: string; // home.packages.cards.<cardKey>
   image: string; // package card image, and the hero unless heroImage is set
@@ -22,6 +29,7 @@ export const PACKAGES: PackageDef[] = [
   {
     slug: 'soil-and-soul',
     ns: '',
+    theme: 'culinary',
     cardKey: 'soilAndSoul',
     image: '/images/agenda/day3.png',
     heroImage: '/images/kotli/houses-overview.jpg',
@@ -38,6 +46,7 @@ export const PACKAGES: PackageDef[] = [
   {
     slug: 'winter-truffles',
     ns: 'winter',
+    theme: 'culinary',
     cardKey: 'winter',
     image: '/images/kotli/interior-fireplace.jpg',
     inset: '/images/hosts/vineyard.jpg',
@@ -65,30 +74,10 @@ export const PACKAGES: PackageDef[] = [
     ],
   },
   {
-    slug: 'hiking-istria',
-    ns: 'hiking',
-    cardKey: 'hiking',
-    image: '/images/kotli/river-mill.jpg',
-    heroImage: '/images/destinations/motovun-hilltop.jpg',
-    inset: '/images/destinations/hum-b.jpg',
-    whyLayers: [
-      { main: '/images/kotli/river-mill.jpg', accent: '/images/kotli/village-street.jpg' },
-      { main: '/images/destinations/hum-stone.jpg', accent: '/images/destinations/hum-c.jpg' },
-      { main: '/images/destinations/motovun-b.jpg', accent: '/images/destinations/motovun-c.jpg' },
-      { main: '/images/destinations/hum-a-v2.jpg', accent: '/images/hosts/vineyard.jpg' },
-      { main: '/images/kotli/houses-overview.jpg', accent: '/images/kotli/stone-tables.jpg' },
-    ],
-    dayImages: [
-      { src: '/images/kotli/river-mill.jpg', alt: 'The old mill on the Mirna in Kotli' },
-      { src: '/images/destinations/hum-a.jpg', alt: 'Hum, at the end of the Glagolitic Alley' },
-      { src: '/images/destinations/motovun-a.jpg', alt: 'Motovun above the Parenzana trail' },
-      { src: '/images/hosts/vineyard.jpg', alt: 'Vineyards of the Mirna valley' },
-      { src: '/images/kotli/terrace.jpg', alt: 'Breakfast on the terrace in Kotli' },
-    ],
-  },
-  {
     slug: 'wine-istria',
     ns: 'wine',
+    theme: 'culinary',
+    draft: true,
     cardKey: 'wine',
     image: '/images/hosts/vineyard.jpg',
     inset: '/images/kotli/stone-tables.jpg',
@@ -105,6 +94,51 @@ export const PACKAGES: PackageDef[] = [
       { src: '/images/destinations/motovun-d.jpg', alt: 'The hills of northern Istria' },
       { src: '/images/hosts/truffle-hunt.jpg', alt: 'Truffles with the Karlić family' },
       { src: '/images/kotli/stone-tables.jpg', alt: 'Farewell morning in Kotli' },
+    ],
+  },
+  {
+    slug: 'parenzana-bike',
+    ns: 'bike',
+    theme: 'active',
+    draft: true,
+    cardKey: 'bike',
+    // No Parenzana photos yet: placeholders from the hilltop towns along the route.
+    image: '/images/destinations/motovun-d.jpg',
+    inset: '/images/destinations/motovun-b.jpg',
+    whyLayers: [
+      { main: '/images/destinations/motovun-a.jpg', accent: '/images/destinations/motovun-c.jpg' },
+      { main: '/images/destinations/motovun-e.jpg', accent: '/images/destinations/hum-c.jpg' },
+      { main: '/images/destinations/motovun-alt.jpg', accent: '/images/hosts/vineyard.jpg' },
+      { main: '/images/destinations/motovun-a-v2.jpg', accent: '/images/destinations/hum-d.jpg' },
+      { main: '/images/kotli/houses-overview.jpg', accent: '/images/kotli/interior-dining.jpg' },
+    ],
+    dayImages: [
+      { src: '/images/kotli/river-mill.jpg', alt: 'The Mirna river in Kotli' },
+      { src: '/images/destinations/motovun-a.jpg', alt: 'Motovun above the Parenzana' },
+      { src: '/images/destinations/motovun-d.jpg', alt: 'The hills of northern Istria' },
+      { src: '/images/kotli/terrace.jpg', alt: 'Breakfast on the terrace in Kotli' },
+    ],
+  },
+  {
+    slug: 'hiking-istria',
+    ns: 'hiking',
+    theme: 'active',
+    draft: true,
+    cardKey: 'hiking',
+    image: '/images/kotli/river-mill.jpg',
+    inset: '/images/destinations/hum-b.jpg',
+    whyLayers: [
+      { main: '/images/kotli/river-mill.jpg', accent: '/images/kotli/village-street.jpg' },
+      { main: '/images/destinations/hum-stone.jpg', accent: '/images/destinations/hum-c.jpg' },
+      { main: '/images/destinations/motovun-b.jpg', accent: '/images/destinations/motovun-c.jpg' },
+      { main: '/images/destinations/hum-a-v2.jpg', accent: '/images/hosts/vineyard.jpg' },
+      { main: '/images/kotli/houses-overview.jpg', accent: '/images/kotli/stone-tables.jpg' },
+    ],
+    dayImages: [
+      { src: '/images/kotli/river-mill.jpg', alt: 'The Mirna and the waterfalls next to Kotli' },
+      { src: '/images/destinations/hum-a.jpg', alt: 'The hills of inland Istria' },
+      { src: '/images/destinations/motovun-a.jpg', alt: 'Motovun above the Parenzana trail' },
+      { src: '/images/kotli/terrace.jpg', alt: 'Breakfast on the terrace in Kotli' },
     ],
   },
 ];

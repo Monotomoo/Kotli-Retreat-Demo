@@ -64,6 +64,16 @@ export default async function PackagePage({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       )}
       <HeaderV2 />
+      {pkg.draft && (
+        // Preview only (English, not translated): goes away when the package content is final.
+        <div
+          className="absolute top-[76px] left-1/2 -translate-x-1/2 z-[1050] px-4 py-2 rounded-full text-[10px] uppercase tracking-[2px] font-semibold whitespace-nowrap pointer-events-none"
+          style={{ backgroundColor: 'rgba(211,183,135,0.95)', color: '#141a12', boxShadow: '0 10px 30px rgba(0,0,0,0.25)' }}
+        >
+          <span className="md:hidden">Preview · details to be confirmed</span>
+          <span className="hidden md:inline">Preview · programme, distances, prices and photos to be confirmed</span>
+        </div>
+      )}
       <main>
         <HeroV2 ns={pkg.ns} image={pkg.heroImage ?? pkg.image} hasDates={!!pkg.dates} />
         {(pkg.full || pkg.whyLayers) && <AccommodationV2 ns={pkg.ns} />}
