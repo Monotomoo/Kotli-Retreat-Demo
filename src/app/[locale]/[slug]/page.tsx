@@ -7,6 +7,7 @@ import { buildJsonLd } from '@/lib/jsonLd';
 import HeaderV2 from '@/components/v2/HeaderV2';
 import HeroV2 from '@/components/v2/HeroV2';
 import WhyV2 from '@/components/v2/WhyV2';
+import RouteMapV2 from '@/components/v2/RouteMapV2';
 import AgendaV2 from '@/components/v2/AgendaV2';
 import DestinationsV2 from '@/components/v2/DestinationsV2';
 import AccommodationV2 from '@/components/v2/AccommodationV2';
@@ -76,6 +77,7 @@ export default async function PackagePage({
       )}
       <main>
         <HeroV2 ns={pkg.ns} image={pkg.heroImage ?? pkg.image} hasDates={!!pkg.dates} />
+        {pkg.map === 'parenzana' && <RouteMapV2 ns={pkg.ns} />}
         {(pkg.full || pkg.whyLayers) && <AccommodationV2 ns={pkg.ns} />}
         {(pkg.full || pkg.whyLayers) && <WhyV2 ns={pkg.ns} layers={pkg.whyLayers} />}
         {pkg.full && <HostsV2 />}

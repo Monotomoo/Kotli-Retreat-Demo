@@ -771,12 +771,12 @@
         "wine": {
           "badge": "All year",
           "name": "Istrian Wine Journey",
-          "tagline": "Malvazija, Teran and Muškat, with the people who make them.",
+          "tagline": "Tastings and cellar visits, with the people who make the wine.",
           "length": "5 days · 4 nights",
           "group": "Groups of 10–34",
           "price": "from €1,190",
           "bestFor": "Wine clubs · gourmet groups · companies",
-          "intro": "Five days among Istria's winemakers: Malvazija from four soils at Kozlović, Muškat and Teran in the Momjan hills, truffles, Chiavalon olive oil and a winemaker's dinner in Kotli. A driver every day, so everyone can taste."
+          "intro": "Five days of tastings and winery visits: Malvazija from four soils at Kozlović, Muškat and Teran in the Momjan hills, family cellars and a winemaker’s dinner in Kotli. A driver every day, so everyone can taste."
         },
         "bike": {
           "badge": "Spring – autumn",
@@ -1270,7 +1270,7 @@
             "soilAndSoul": "Hunt with the Karlić family + cooking class",
             "winter": "Lunch with the Karlić family",
             "hiking": "—",
-            "wine": "Tasting with the Karlić family",
+            "wine": "—",
             "bike": "—"
           }
         },
@@ -1280,7 +1280,7 @@
             "soilAndSoul": "Kozlović; Roxanich in Spirit of Istria",
             "winter": "Kozlović",
             "hiking": "—",
-            "wine": "Kozlović + two in Momjan",
+            "wine": "Kozlović, two in Momjan + two more family cellars",
             "bike": "—"
           }
         },
@@ -1290,7 +1290,7 @@
             "soilAndSoul": "Chiavalon tasting",
             "winter": "—",
             "hiking": "—",
-            "wine": "Chiavalon tasting",
+            "wine": "—",
             "bike": "—"
           }
         },
@@ -1779,9 +1779,9 @@
       "people": "10 – 34 guests per group",
       "season": "All year · harvest in September",
       "hooks": [
-        "Four wineries",
+        "Tastings every day",
         "Malvazija, Teran, Muškat",
-        "A winemaker's dinner",
+        "Cellar visits with the winemakers",
         "Driven every day"
       ]
     },
@@ -1877,25 +1877,25 @@
         },
         {
           "number": "4",
-          "theme": "Winemaker's Dinner",
-          "title": "Truffles, olive oil and a long table",
-          "narrative": "A morning with the Karlić family and their truffles, an olive oil tasting at Chiavalon, and in the evening a winemaker's dinner in Kotli, each course paired with a different Istrian wine.",
+          "theme": "More Cellars",
+          "title": "Two more tastings and a winemaker’s dinner",
+          "narrative": "Two more family cellars, a long lunch with wine pairing, and in the evening a dinner in Kotli where every course comes with its own wine.",
           "schedule": [
             {
               "time": "10:00",
-              "text": "Truffle tasting with the Karlić family"
+              "text": "Cellar visit and tasting at a family winery"
             },
             {
               "time": "13:00",
-              "text": "Olive oil tasting at Chiavalon"
+              "text": "Lunch with wine pairing"
             },
             {
-              "time": "16:00",
-              "text": "Free afternoon"
+              "time": "15:30",
+              "text": "Second tasting"
             },
             {
-              "time": "19:30",
-              "text": "Winemaker's dinner — five courses, five wines"
+              "time": "20:00",
+              "text": "Winemaker’s dinner — five courses, five wines"
             }
           ],
           "meals": [
@@ -1903,7 +1903,7 @@
             "Lunch",
             "Dinner"
           ],
-          "host": "Karlić family · Chiavalon"
+          "host": ""
         },
         {
           "number": "5",
@@ -1946,7 +1946,7 @@
             "Kozlović — Malvazija from four soils + lunch",
             "Two family wineries in the Momjan hills",
             "Winemaker's dinner, five courses and five wines",
-            "Truffle tasting + Chiavalon olive oil",
+            "Two more family cellars on day four",
             "Daily transport with a driver — nobody drives after a tasting"
           ],
           "cta": "Reserve your date",
@@ -1991,9 +1991,8 @@
         "All meals: breakfast, lunch, dinner + house wine and water",
         "Tasting and lunch at Kozlović winery",
         "Two family wineries in the Momjan hills + konoba lunch with pairing",
+        "Two more family cellars + lunch with wine pairing",
         "Winemaker's dinner in Kotli, five courses and five wines",
-        "Truffle tasting with the Karlić family",
-        "Olive oil tasting at Chiavalon",
         "Motovun and Grožnjan",
         "Daily transport with a driver, all 5 days",
         "Farewell wine package"
@@ -2051,7 +2050,7 @@
         },
         {
           "title": "Food to Match",
-          "text": "Truffles from the Karlić family, olive oil from Chiavalon and a winemaker's dinner in Kotli."
+          "text": "Lunches with wine pairing at the wineries and a winemaker’s dinner in Kotli, five courses and five wines."
         },
         {
           "title": "Nobody Drives",
@@ -2111,8 +2110,8 @@
       "season": "Spring to autumn",
       "hooks": [
         "Normal bike or e-bike",
+        "Guided or on your own",
         "Stages made to your level",
-        "Tunnels, viaducts, hilltop towns",
         "A stone house every night"
       ]
     },
@@ -2253,7 +2252,7 @@
           "variant": "standard",
           "badge": "Most popular",
           "name": "The Classic",
-          "slogan": "The Croatian Parenzana, in two stages.",
+          "slogan": "The Croatian Parenzana, in two days.",
           "price": "Price on request",
           "info": "per person · 4 days / 3 nights",
           "minNote": "Normal bike or e-bike",
@@ -2270,13 +2269,13 @@
           "variant": "standard",
           "badge": "Sport",
           "name": "End to End",
-          "slogan": "Long days in the saddle, all the way to the sea.",
+          "slogan": "The whole line, Trieste to Poreč.",
           "price": "Price on request",
           "info": "per person · 4 days / 3 nights",
           "minNote": "For regular cyclists",
           "includes": [
             "Long daily stages",
-            "The route toward the coast at Poreč",
+            "Through Italy, Slovenia and Croatia",
             "Normal bike or e-bike",
             "Transfers to and from every stage"
           ],
@@ -2284,7 +2283,7 @@
           "featured": false
         }
       ],
-      "footerNote": "Every ride is planned for your group: tell us how far you like to ride and whether you want a normal bike or an e-bike. Own arrival to Kotli."
+      "footerNote": "Every ride is planned for your group: guided by a local guide or on your own with the route and transfers arranged. Tell us how far you like to ride and whether you want a normal bike or an e-bike. Own arrival to Kotli."
     },
     "includes": {
       "label": "What’s Included",
@@ -2298,7 +2297,7 @@
         "3 nights in stone houses (80–140 m²) with pool & fireplace",
         "Breakfast, lunch and dinner + house wine and water",
         "Normal bike or e-bike, fitted to you",
-        "Route planned for your level",
+        "Route planned for your level, guided or self-guided",
         "Transfers to the start of each stage and back to Kotli"
       ],
       "no": [
@@ -2375,6 +2374,10 @@
           "a": "Both are available. Tell us when you book and we’ll have the right bikes ready."
         },
         {
+          "q": "Guided or on our own?",
+          "a": "Both. Ride with a local guide, or on your own with the route planned for your level and transfers to the start of each stage."
+        },
+        {
           "q": "What is the trail like?",
           "a": "Mostly gravel and packed earth on the old railway bed, with gentle climbs and unlit tunnels. A bike light is a good idea."
         },
@@ -2388,6 +2391,58 @@
         }
       ]
     },
-    "stickyMobile": "Plan Your Ride — Send Inquiry"
+    "stickyMobile": "Plan Your Ride — Send Inquiry",
+    "routeMap": {
+      "label": "The Route",
+      "title": "The old railway, from Trieste to Poreč",
+      "intro": "{km} km through Italy, Slovenia and Croatia, on the bed of a narrow-gauge line. Choose a level to see your part of it.",
+      "mapAlt": "Map of northern Istria with the Parenzana trail from Trieste to Poreč and Kotli on the Mirna river",
+      "packageName": "The Parenzana by Bike",
+      "levels": {
+        "relaxed": {
+          "badge": "Relaxed",
+          "name": "Easy Rider",
+          "from": "Grožnjan",
+          "to": "Motovun",
+          "text": "The best-known stretch: tunnels and viaducts between the hilltop towns, mostly downhill from Grožnjan to the Mirna valley."
+        },
+        "classic": {
+          "badge": "Classic",
+          "name": "The Classic",
+          "from": "Slovenian border",
+          "to": "Poreč",
+          "text": "The whole Croatian section in two days, past Buje, Grožnjan, Motovun and Vižinada to the sea at Poreč."
+        },
+        "sport": {
+          "badge": "Sport",
+          "name": "End to End",
+          "from": "Trieste",
+          "to": "Poreč",
+          "text": "The complete line through three countries, from the Gulf of Trieste along the Slovenian coast and across inland Istria to Poreč."
+        }
+      },
+      "stats": {
+        "distance": "Distance",
+        "climb": "Climbing",
+        "highest": "Highest point"
+      },
+      "profile": "Height profile",
+      "legend": {
+        "trail": "Your stretch of the Parenzana",
+        "transfer": "Transfer from Kotli",
+        "base": "Your base"
+      },
+      "labels": {
+        "Italy": "Italy",
+        "Slovenia": "Slovenia",
+        "Croatia": "Croatia",
+        "Adriatic Sea": "Adriatic Sea",
+        "Gulf of Trieste": "Gulf of Trieste",
+        "Mirna": "Mirna"
+      },
+      "cta": "Plan {level}",
+      "note": "Distances and climbing are measured on the old railway line. Your daily stages are planned with you, guided or on your own.",
+      "credit": "Map data © OpenStreetMap contributors"
+    }
   }
 }

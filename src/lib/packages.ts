@@ -11,6 +11,8 @@ export interface PackageDef {
   theme: Theme; // groups the package in the menu and on the homepage (home.packages.themes.<theme>)
   /** content not final yet: shows a "preview" note on the page */
   draft?: boolean;
+  /** route map section (src/lib/maps), shown right after the hero */
+  map?: 'parenzana';
   ns: string; // '' = root namespace (hero, agenda, …)
   cardKey: string; // home.packages.cards.<cardKey>
   image: string; // package card image, and the hero unless heroImage is set
@@ -92,7 +94,7 @@ export const PACKAGES: PackageDef[] = [
       { src: '/images/kotli/terrace.jpg', alt: 'Welcome aperitif on the terrace in Kotli' },
       { src: '/images/hosts/vineyard.jpg', alt: 'Malvazija vineyards at Kozlović' },
       { src: '/images/destinations/motovun-d.jpg', alt: 'The hills of northern Istria' },
-      { src: '/images/hosts/truffle-hunt.jpg', alt: 'Truffles with the Karlić family' },
+      { src: '/images/agenda/day3.png', alt: 'A tasting at golden hour' },
       { src: '/images/kotli/stone-tables.jpg', alt: 'Farewell morning in Kotli' },
     ],
   },
@@ -101,6 +103,7 @@ export const PACKAGES: PackageDef[] = [
     ns: 'bike',
     theme: 'active',
     draft: true,
+    map: 'parenzana',
     cardKey: 'bike',
     // No Parenzana photos yet: placeholders from the hilltop towns along the route.
     image: '/images/destinations/motovun-d.jpg',
