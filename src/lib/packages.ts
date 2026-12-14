@@ -12,7 +12,7 @@ export interface PackageDef {
   /** content not final yet: shows a "preview" note on the page */
   draft?: boolean;
   /** route map section (src/lib/maps), shown right after the hero */
-  map?: 'parenzana';
+  map?: 'parenzana' | 'hikeBike';
   ns: string; // '' = root namespace (hero, agenda, …)
   cardKey: string; // home.packages.cards.<cardKey>
   image: string; // package card image, and the hero unless heroImage is set
@@ -98,6 +98,38 @@ export const PACKAGES: PackageDef[] = [
       { src: '/images/kotli/stone-tables.jpg', alt: 'Farewell morning in Kotli' },
     ],
   },
+  {
+    slug: 'hike-and-bike',
+    ns: 'hikeBike',
+    theme: 'active',
+    draft: true,
+    map: 'hikeBike',
+    cardKey: 'hikeBike',
+    image: '/images/kotli/river-mill.jpg',
+    heroImage: '/images/destinations/motovun-d.jpg',
+    inset: '/images/destinations/motovun-a.jpg',
+    whyLayers: [
+      { main: '/images/destinations/motovun-a.jpg', accent: '/images/destinations/motovun-c.jpg' },
+      { main: '/images/destinations/motovun-e.jpg', accent: '/images/destinations/hum-c.jpg' },
+      { main: '/images/kotli/river-mill.jpg', accent: '/images/kotli/village-street.jpg' },
+      { main: '/images/destinations/motovun-alt.jpg', accent: '/images/hosts/vineyard.jpg' },
+      { main: '/images/kotli/houses-overview.jpg', accent: '/images/kotli/interior-dining.jpg' },
+    ],
+    dayImages: [
+      { src: '/images/kotli/terrace.jpg', alt: 'Dinner on the terrace in Kotli' },
+      { src: '/images/destinations/motovun-a.jpg', alt: 'Motovun above the Parenzana' },
+      { src: '/images/kotli/river-mill.jpg', alt: 'The Mirna and the waterfalls at Kotli' },
+      { src: '/images/kotli/houses-overview.jpg', alt: 'The stone houses of Kotli' },
+    ],
+  },
+];
+
+/**
+ * Parked for later (longer bike tour, longer hike): content stays in the message files
+ * (namespaces bike, hiking) but nothing is routed or listed. Move an entry back into
+ * PACKAGES to publish it again.
+ */
+export const PARKED_PACKAGES: PackageDef[] = [
   {
     slug: 'parenzana-bike',
     ns: 'bike',

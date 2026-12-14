@@ -214,6 +214,43 @@ function SideCard({ pkg, index }: { pkg: PackageDef; index: number }) {
   );
 }
 
+/** Fills the row next to a theme's only package with what is coming next in that theme. */
+function SoonCard({ theme }: { theme: string }) {
+  const t = useTranslations(`home.packages.themes.${theme}.soon`);
+  return (
+    <motion.article
+      className="rounded-[10px] p-8 md:p-10 flex flex-col justify-between min-h-[260px]"
+      style={{ border: '1px dashed rgba(138,107,63,0.45)', backgroundColor: 'rgba(176,141,87,0.05)' }}
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.3 }}
+      transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+    >
+      <div>
+        <div className="flex items-center gap-3 mb-5">
+          <span className="w-8 h-px" style={{ backgroundColor: BRASS }} />
+          <span className="text-[10px] uppercase tracking-[3px] font-semibold" style={{ color: BRASS_DARK }}>
+            {t('label')}
+          </span>
+        </div>
+        <h4 className="font-display font-light text-[clamp(28px,2.6vw,38px)] leading-[1.05]" style={{ color: INK }}>
+          {t('title')}
+        </h4>
+        <p className="font-serif italic text-[16px] leading-relaxed mt-4 max-w-[440px]" style={{ color: 'rgba(28,26,21,0.62)' }}>
+          {t('text')}
+        </p>
+      </div>
+      <button
+        onClick={scrollToContact}
+        className="self-start mt-8 px-5 py-3 text-[10.5px] font-semibold uppercase tracking-[2.5px] cursor-pointer rounded-full bg-transparent transition-colors duration-300 hover:bg-[#1c1a15] hover:text-[#f6f3ec]"
+        style={{ border: '1px solid rgba(28,26,21,0.35)', color: INK }}
+      >
+        {t('cta')} →
+      </button>
+    </motion.article>
+  );
+}
+
 export default function PackagesV2() {
   const t = useTranslations('home.packages');
   const featured = PACKAGES.find((p) => p.slug === FEATURED) ?? PACKAGES[0];
@@ -281,6 +318,7 @@ export default function PackagesV2() {
                     {inTheme.map((p, i) => (
                       <SideCard key={p.slug} pkg={p} index={i} />
                     ))}
+                    {inTheme.length === 1 && t.has(`themes.${theme}.soon.title`) && <SoonCard theme={theme} />}
                   </div>
                 </div>
               );
