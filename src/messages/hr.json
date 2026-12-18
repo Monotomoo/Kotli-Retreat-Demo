@@ -2523,13 +2523,14 @@
       "profile": "Visinski profil",
       "legend": {
         "route": "Ruta dana",
-        "transfer": "Prijevoz iz Kotli",
+        "transfer": "Kombi iz Kotli",
         "waterfall": "Slap",
         "base": "Vaša baza"
       },
       "cta": "Isplanirajte svoj Hike & Bike",
       "note": "Duljina i uspon izmjereni su na samim rutama. Oba dana možemo skratiti ili produljiti za vašu grupu.",
-      "credit": "Podaci karte © OpenStreetMap contributors"
+      "credit": "Podaci karte © OpenStreetMap contributors",
+      "van": "{km} km · oko 1 h"
     },
     "agenda": {
       "label": "Dan po dan",
@@ -2564,7 +2565,7 @@
           "schedule": [
             {
               "time": "09:00",
-              "text": "Prijevoz do Grožnjana"
+              "text": "Kombijem do Grožnjana"
             },
             {
               "time": "10:00",
@@ -2580,7 +2581,7 @@
             },
             {
               "time": "16:00",
-              "text": "Povratak u Kotle"
+              "text": "Kombijem natrag u Kotle"
             },
             {
               "time": "19:30",

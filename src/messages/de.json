@@ -2523,13 +2523,14 @@
       "profile": "Height profile",
       "legend": {
         "route": "Route of the day",
-        "transfer": "Transfer from Kotli",
+        "transfer": "Van from Kotli",
         "waterfall": "Waterfall",
         "base": "Your base"
       },
       "cta": "Plan your Hike & Bike",
       "note": "Distances and climbing are measured on the routes. We can shorten or lengthen either day for your group.",
-      "credit": "Map data © OpenStreetMap contributors"
+      "credit": "Map data © OpenStreetMap contributors",
+      "van": "{km} km · about 1 h"
     },
     "agenda": {
       "label": "Day by Day",
@@ -2564,7 +2565,7 @@
           "schedule": [
             {
               "time": "09:00",
-              "text": "Transfer to Grožnjan"
+              "text": "Van to Grožnjan"
             },
             {
               "time": "10:00",
@@ -2580,7 +2581,7 @@
             },
             {
               "time": "16:00",
-              "text": "Transfer back to Kotli"
+              "text": "Van back to Kotli"
             },
             {
               "time": "19:30",

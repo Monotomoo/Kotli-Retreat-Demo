@@ -177,6 +177,21 @@ export default function TrailMapV2({ ns, map }: { ns: string; map: TrailMap }) {
               {/* All of the Parenzana, faint, for context */}
               <path d={PARENZANA.route} fill="none" stroke="rgba(211,183,135,0.22)" strokeWidth="2" vectorEffect="non-scaling-stroke" />
 
+              {/* The van's road from Kotli to the start of the ride: dark casing so it reads next to the river */}
+              <motion.g initial={false} animate={{ opacity: stageKey === 'bike' ? 1 : 0 }} transition={{ duration: 0.5 }}>
+                <path d={map.van.d} fill="none" stroke={INK} strokeWidth={6 * u} strokeLinejoin="round" opacity="0.85" />
+                <motion.path
+                  d={map.van.d}
+                  fill="none"
+                  stroke={IVORY}
+                  strokeWidth={2.2 * u}
+                  strokeLinejoin="round"
+                  strokeDasharray={`${7 * u} ${5 * u}`}
+                  animate={{ strokeDashoffset: [0, -24 * u] }}
+                  transition={{ duration: 1.4, repeat: Infinity, ease: 'linear' }}
+                />
+              </motion.g>
+
               {/* Stages: the inactive one stays visible but quiet */}
               {map.stages.map((s) =>
                 s.key === stageKey ? null : (
@@ -197,17 +212,6 @@ export default function TrailMapV2({ ns, map }: { ns: string; map: TrailMap }) {
                 transition={{ duration: 1.8, delay: 0.5, ease: EASE }}
               />
 
-              {/* Transfer from Kotli to the bike stage */}
-              <motion.path
-                d={map.transfer}
-                fill="none"
-                stroke={BRASS}
-                strokeWidth={1.8 * u}
-                strokeDasharray={`${3 * u} ${7 * u}`}
-                animate={{ strokeDashoffset: [0, -20 * u], opacity: stageKey === 'bike' ? 1 : 0.25 }}
-                transition={{ strokeDashoffset: { duration: 1.2, repeat: Infinity, ease: 'linear' }, opacity: { duration: 0.5 } }}
-              />
-
               {/* Waterfalls */}
               {map.waterfalls.map((w, i) => (
                 <g key={i} transform={`translate(${w.x} ${w.y})`}>
@@ -225,15 +229,35 @@ export default function TrailMapV2({ ns, map }: { ns: string; map: TrailMap }) {
                 <g key={p.name} transform={`translate(${p.x} ${p.y})`}>
                   <circle r={3.5 * u} fill="rgba(246,243,236,0.7)" stroke={INK} strokeWidth={1.5 * u} />
                   <text
-                    x={(p.anchor === 'end' ? -8 : 8) * u}
-                    y={4.5 * u}
-                    textAnchor={p.anchor ?? 'start'}
+                    x={(p.anchor === 'top' ? -16 : 8) * u}
+                    y={(p.anchor === 'top' ? -11 : 4.5) * u}
                     style={{ fontSize: 14 * u, fill: 'rgba(246,243,236,0.75)' }}
                   >
                     {p.name}
                   </text>
                 </g>
               ))}
+
+              {/* Van label on the road */}
+              <motion.g
+                initial={false}
+                animate={{ opacity: stageKey === 'bike' ? 1 : 0 }}
+                transition={{ duration: 0.5 }}
+              >
+                <g transform={`translate(${map.van.label.x} ${map.van.label.y}) scale(${u})`}>
+                  <line x1="0" y1="-3" x2="0" y2="-30" stroke={IVORY} strokeWidth="1.2" opacity="0.7" />
+                  <rect x="-146" y="-60" width="160" height="30" rx="15" fill={IVORY} />
+                  <g transform="translate(-134 -53)" fill={INK}>
+                    <path d="M1 2h13l5 6v6H1z" />
+                    <path d="M14.5 4v4h3.2z" fill={IVORY} />
+                    <circle cx="5.5" cy="14" r="2.6" stroke={IVORY} />
+                    <circle cx="14.5" cy="14" r="2.6" stroke={IVORY} />
+                  </g>
+                  <text x="-55" y="-40.5" textAnchor="middle" style={{ fontSize: 12.5, fill: INK, fontWeight: 600 }}>
+                    {t('van', { km: map.van.km })}
+                  </text>
+                </g>
+              </motion.g>
 
               {/* Kotli */}
               <g transform={`translate(${map.kotli.x} ${map.kotli.y})`}>
@@ -332,10 +356,12 @@ export default function TrailMapV2({ ns, map }: { ns: string; map: TrailMap }) {
               <span className="w-6 h-[3px] rounded-full" style={{ backgroundColor: BRASS_LIGHT }} />
               {t('legend.route')}
             </span>
-            <span className="flex items-center gap-2">
-              <span className="w-6 border-t-2 border-dashed" style={{ borderColor: BRASS }} />
-              {t('legend.transfer')}
-            </span>
+            {stageKey === 'bike' && (
+              <span className="flex items-center gap-2">
+                <span className="w-6 border-t-2 border-dashed" style={{ borderColor: IVORY }} />
+                {t('legend.transfer')}
+              </span>
+            )}
             <span className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: `${WATER}0.95)` }} />
               {t('legend.waterfall')}

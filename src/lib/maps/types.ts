@@ -16,10 +16,10 @@ export interface TrailStage {
 export interface TrailMap {
   views: Record<string, View>;
   kotli: { x: number; y: number };
-  /** dashed transfer from Kotli to the start of the bike stage */
-  transfer: string;
+  /** the van's real road route from Kotli to the start of the bike stage */
+  van: { km: number; d: string; label: { x: number; y: number } };
   streams: string;
   waterfalls: { name: string; x: number; y: number }[];
-  places: { name: string; x: number; y: number; anchor?: 'end' }[];
+  places: { name: string; x: number; y: number; anchor?: 'top' }[];
   stages: TrailStage[];
 }
