@@ -2502,14 +2502,14 @@
       "stages": {
         "bike": {
           "badge": "2. dan · Biciklom",
-          "name": "Parenzana",
+          "name": "Najbolje od Parenzane",
           "from": "Grožnjan",
           "to": "Motovun",
           "text": "Najpoznatija dionica stare pruge Trst – Poreč: tuneli i vijadukti između gradića na brežuljcima, većinom nizbrdo od Grožnjana do doline Mirne."
         },
         "trail": {
           "badge": "3. dan · Pješice",
-          "name": "Sedam slapova",
+          "name": "Čarolija 7 slapova",
           "from": "Kotli",
           "to": "Kotli",
           "text": "Označena Staza sedam slapova kružna je staza koja počinje i završava u Kotlima, a vodi uz slapove kao što su Zelenšćak, Grjok, Mala Peć i Vela peč. Neki od njih teku samo nakon kiše."
@@ -2560,7 +2560,7 @@
         {
           "number": "2",
           "theme": "Biciklom",
-          "title": "Parenzana, od Grožnjana do Motovuna",
+          "title": "Najbolje od Parenzane",
           "narrative": "Sat vremena vožnje do Grožnjana, gdje vam podešavamo bicikl, obični ili električni. Zatim 24 km starom prugom, kroz tunele i preko vijadukata, do doline Mirne i dalje prema Motovunu.",
           "schedule": [
             {
@@ -2598,7 +2598,7 @@
         {
           "number": "3",
           "theme": "Pješice",
-          "title": "Staza sedam slapova",
+          "title": "Čarolija 7 slapova",
           "narrative": "Ravno s kućnog praga: označena kružna staza kreće iz Kotli, prolazi uz sedam slapova i vraća vas u selo.",
           "schedule": [
             {

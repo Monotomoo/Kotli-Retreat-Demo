@@ -2502,14 +2502,14 @@
       "stages": {
         "bike": {
           "badge": "Day 2 · By bike",
-          "name": "The Parenzana",
+          "name": "Best of Parenzana",
           "from": "Grožnjan",
           "to": "Motovun",
           "text": "The best-known stretch of the old Trieste–Poreč railway: tunnels and viaducts between the hilltop towns, mostly downhill from Grožnjan to the Mirna valley."
         },
         "trail": {
           "badge": "Day 3 · On foot",
-          "name": "Seven Waterfalls",
+          "name": "Magic of the 7 Waterfalls",
           "from": "Kotli",
           "to": "Kotli",
           "text": "The marked Trail of Seven Waterfalls is a loop that starts and ends in Kotli, past falls such as Zelenšćak, Grjok, Mala Peć and Vela peč. Some of them run only after rain."
@@ -2560,7 +2560,7 @@
         {
           "number": "2",
           "theme": "By Bike",
-          "title": "The Parenzana, Grožnjan to Motovun",
+          "title": "Best of Parenzana",
           "narrative": "An hour’s drive to Grožnjan, where your bike is fitted, normal or electric. Then 24 km on the old railway, through tunnels and over viaducts, down to the Mirna valley and on to Motovun.",
           "schedule": [
             {
@@ -2598,7 +2598,7 @@
         {
           "number": "3",
           "theme": "On Foot",
-          "title": "The Trail of Seven Waterfalls",
+          "title": "Magic of the 7 Waterfalls",
           "narrative": "Straight from your door: the marked loop starts in Kotli and passes seven waterfalls before it brings you back to the village.",
           "schedule": [
             {
