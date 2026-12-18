@@ -116,7 +116,7 @@ export const PACKAGES: PackageDef[] = [
       { main: '/images/kotli/houses-overview.jpg', accent: '/images/kotli-gallery/4.jpg' },
     ],
     dayImages: [
-      { src: '/images/kotli/terrace.jpg', alt: 'Dinner on the terrace in Kotli' },
+      { src: '/images/kotli/terrace.jpg', alt: 'The terrace in Kotli' },
       { src: '/images/destinations/motovun-a.jpg', alt: 'Motovun above the Parenzana' },
       { src: '/images/kotli/river-mill.jpg', alt: 'The Mirna and the waterfalls at Kotli' },
       { src: '/images/kotli-gallery/8-6.jpg', alt: 'A stone house in Kotli in the morning' },

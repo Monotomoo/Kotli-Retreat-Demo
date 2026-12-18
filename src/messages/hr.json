@@ -2584,7 +2584,7 @@
             },
             {
               "time": "19:30",
-              "text": "Večera u Kotlima"
+              "text": "Večera u lokalnom restoranu u blizini"
             }
           ],
           "meals": [
@@ -2598,7 +2598,7 @@
           "number": "3",
           "theme": "Pješice",
           "title": "Staza sedam slapova",
-          "narrative": "Danas nema prijevoza: označena kružna staza kreće iz Kotli, prolazi uz sedam slapova i vraća vas u selo.",
+          "narrative": "Ravno s kućnog praga: označena kružna staza kreće iz Kotli, prolazi uz sedam slapova i vraća vas u selo.",
           "schedule": [
             {
               "time": "09:00",
@@ -2614,7 +2614,7 @@
             },
             {
               "time": "19:30",
-              "text": "Oproštajna večera"
+              "text": "Oproštajna večera u lokalnom restoranu"
             }
           ],
           "meals": [
@@ -2661,7 +2661,7 @@
           "minNote": "Parovi, prijatelji i grupe",
           "includes": [
             "3 noći u kamenim kućama s bazenom i kaminom",
-            "Doručak, ručak i večera uz kućno vino",
+            "Doručak, ručak i večera u lokalnim restoranima, uz kućno vino",
             "Obični bicikl ili e-bicikl za dan na Parenzani",
             "Prijevoz na dan vožnje biciklom",
             "Staza sedam slapova iz Kotli",
@@ -2706,7 +2706,7 @@
       "noSubtitle": "Molimo organizirajte sami",
       "yes": [
         "3 noći u kamenim kućama (80–140 m²) s bazenom i kaminom",
-        "Doručak, ručak i večera uz kućno vino i vodu",
+        "Doručak, ručak i večera u lokalnim restoranima, uz kućno vino i vodu",
         "Obični bicikl ili e-bicikl, podešen za vas",
         "Prijevoz do Grožnjana i povratak iz Motovuna",
         "Staza sedam slapova, s polaskom iz Kotli",
@@ -2761,7 +2761,7 @@
         },
         {
           "title": "Sedam slapova pred vratima",
-          "text": "Staza sedam slapova počinje u Kotlima. Za dan pješačenja prijevoz uopće nije potreban."
+          "text": "Staza sedam slapova počinje u Kotlima, pa krećete pješice ravno s kućnog praga."
         },
         {
           "title": "S vodičem ili samostalno",
@@ -2769,7 +2769,7 @@
         },
         {
           "title": "Povratak u kamenu kuću",
-          "text": "Svaka večer završava u Kotlima, večerom za dugim stolom i u vlastitoj kući."
+          "text": "Nakon večere u lokalnom restoranu vraćate se u mir Kotli i u vlastitu kamenu kuću."
         }
       ]
     },

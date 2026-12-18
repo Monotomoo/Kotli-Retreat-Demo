@@ -2584,7 +2584,7 @@
             },
             {
               "time": "19:30",
-              "text": "Dinner in Kotli"
+              "text": "Dinner at a local restaurant nearby"
             }
           ],
           "meals": [
@@ -2598,7 +2598,7 @@
           "number": "3",
           "theme": "On Foot",
           "title": "The Trail of Seven Waterfalls",
-          "narrative": "No transfer today: the marked loop starts in Kotli and passes seven waterfalls before it brings you back to the village.",
+          "narrative": "Straight from your door: the marked loop starts in Kotli and passes seven waterfalls before it brings you back to the village.",
           "schedule": [
             {
               "time": "09:00",
@@ -2614,7 +2614,7 @@
             },
             {
               "time": "19:30",
-              "text": "Farewell dinner"
+              "text": "Farewell dinner at a local restaurant"
             }
           ],
           "meals": [
@@ -2661,7 +2661,7 @@
           "minNote": "Couples, friends and groups",
           "includes": [
             "3 nights in stone houses with pool & fireplace",
-            "Breakfast, lunch and dinner + house wine",
+            "Breakfast, lunch and dinner at local restaurants + house wine",
             "Normal bike or e-bike for the Parenzana day",
             "Transfers for the bike day",
             "Trail of Seven Waterfalls from Kotli",
@@ -2706,7 +2706,7 @@
       "noSubtitle": "Please arrange yourself",
       "yes": [
         "3 nights in stone houses (80–140 m²) with pool & fireplace",
-        "Breakfast, lunch and dinner + house wine and water",
+        "Breakfast, lunch and dinner at local restaurants + house wine and water",
         "Normal bike or e-bike, fitted to you",
         "Transfer to Grožnjan and back from Motovun",
         "The Trail of Seven Waterfalls, starting in Kotli",
@@ -2761,7 +2761,7 @@
         },
         {
           "title": "Seven Waterfalls at the Door",
-          "text": "The Trail of Seven Waterfalls starts in Kotli. The walking day needs no transfer at all."
+          "text": "The Trail of Seven Waterfalls starts in Kotli, so you walk straight from your door."
         },
         {
           "title": "Guided or On Your Own",
@@ -2769,7 +2769,7 @@
         },
         {
           "title": "Back to a Stone House",
-          "text": "Every evening ends in Kotli, with dinner at a long table and a house of your own."
+          "text": "After dinner at a local restaurant, you come back to the quiet of Kotli and a house of your own."
         }
       ]
     },
