@@ -2561,7 +2561,7 @@
           "number": "2",
           "theme": "By Bike",
           "title": "Best of Parenzana",
-          "narrative": "An hour’s drive to Grožnjan, where your bike is fitted, normal or electric. Then 24 km on the old railway, through tunnels and over viaducts, down to the Mirna valley and on to Motovun.",
+          "narrative": "An hour by van to Grožnjan, a hilltop town of artists and galleries, with time for a short walk before your bike is fitted, normal or electric. Then 24 km on the old railway, through tunnels and over viaducts, down to the Mirna valley and on to Motovun.",
           "schedule": [
             {
               "time": "09:00",
@@ -2569,10 +2569,14 @@
             },
             {
               "time": "10:00",
-              "text": "Bike fitting in Grožnjan"
+              "text": "A walk through Grožnjan, the town of artists"
             },
             {
               "time": "10:30",
+              "text": "Bike and helmet fitting"
+            },
+            {
+              "time": "11:00",
               "text": "Ride on the Parenzana to Motovun (24 km)"
             },
             {
@@ -2580,7 +2584,7 @@
               "text": "Lunch on the way"
             },
             {
-              "time": "16:00",
+              "time": "16:30",
               "text": "Van back to Kotli"
             },
             {
@@ -2599,19 +2603,23 @@
           "number": "3",
           "theme": "On Foot",
           "title": "Magic of the 7 Waterfalls",
-          "narrative": "Straight from your door: the marked loop starts in Kotli and passes seven waterfalls before it brings you back to the village.",
+          "narrative": "Straight from your door: the marked loop starts in Kotli and passes seven waterfalls, with a picnic beside one of them, before it brings you back to the village.",
           "schedule": [
             {
-              "time": "09:00",
+              "time": "08:30",
               "text": "Breakfast on the terrace"
             },
             {
-              "time": "10:00",
+              "time": "09:30",
               "text": "Walk the Trail of Seven Waterfalls (13.6 km loop)"
             },
             {
-              "time": "14:00",
-              "text": "Lunch"
+              "time": "12:30",
+              "text": "Picnic at a waterfall"
+            },
+            {
+              "time": "15:00",
+              "text": "Back in Kotli, free time"
             },
             {
               "time": "19:30",
@@ -2620,7 +2628,7 @@
           ],
           "meals": [
             "Breakfast",
-            "Lunch",
+            "Picnic",
             "Dinner"
           ],
           "host": ""
@@ -2628,20 +2636,25 @@
         {
           "number": "4",
           "theme": "Departure",
-          "title": "A last morning by the river",
-          "narrative": "Breakfast on the terrace and the road home.",
+          "title": "Hum, on the Way Home",
+          "narrative": "Breakfast on the terrace, then a short stop in Hum, known as the smallest town in the world: a walk through its stone lanes and, for those who aren’t driving, a taste of biska, the local mistletoe brandy.",
           "schedule": [
             {
               "time": "09:00",
               "text": "Breakfast on the terrace"
             },
             {
-              "time": "11:00",
+              "time": "10:30",
               "text": "Check-out"
+            },
+            {
+              "time": "11:00",
+              "text": "Hum: a short walk and a biska tasting"
             }
           ],
           "meals": [
-            "Breakfast"
+            "Breakfast",
+            "Biska tasting"
           ],
           "host": ""
         }
@@ -2663,9 +2676,11 @@
           "includes": [
             "3 nights in stone houses with pool & fireplace",
             "Breakfast and lunch, plus dinner at local restaurants",
-            "Normal bike or e-bike for the Parenzana day",
+            "Normal bike or e-bike, with a helmet",
             "Transfers for the bike day and to the restaurants",
             "Trail of Seven Waterfalls from Kotli",
+            "Picnic at a waterfall",
+            "Hum and a biska tasting",
             "Guided or self-guided"
           ],
           "cta": "Send inquiry",
@@ -2708,17 +2723,20 @@
       "yes": [
         "3 nights in stone houses (80–140 m²) with pool & fireplace",
         "Breakfast and lunch, plus dinner at local restaurants",
-        "Normal bike or e-bike, fitted to you",
+        "Normal bike or e-bike, fitted to you, with a helmet and repair kit",
         "Transfer to Grožnjan and back from Motovun",
         "Transfer to the restaurants and back on day 2 and day 3",
         "The Trail of Seven Waterfalls, starting in Kotli",
-        "Guided or self-guided, as you prefer"
+        "Picnic at a waterfall on day 3",
+        "A walk through Hum and a biska tasting on day 4",
+        "Guided or self-guided, as you prefer",
+        "A number to call on both days, also if you go without a guide"
       ],
       "no": [
         "Travel to Kotli (car, flight, train)",
         "Wine with meals",
         "Walking boots and cycling clothes",
-        "Travel cancellation insurance (recommended)",
+        "Travel, accident and cancellation insurance (recommended)",
         "Personal expenses and gratuities"
       ]
     },
@@ -2789,6 +2807,10 @@
           "a": "Whichever you prefer. Tell us when you book and we’ll have the right bikes ready."
         },
         {
+          "q": "What if a bike breaks down?",
+          "a": "You have a repair kit and a number to call. If it can’t be fixed on the spot, we pick you up with the van."
+        },
+        {
           "q": "Guided or on our own?",
           "a": "Both. With a local guide, or on your own with the routes planned and the transfers arranged."
         },
@@ -2798,7 +2820,7 @@
         },
         {
           "q": "What if it rains?",
-          "a": "We can swap the two days, or shorten a route."
+          "a": "We can swap the two days or shorten a route. After heavy rain the trail by the water can be slippery, so we decide with you that morning."
         },
         {
           "q": "Can couples book, or only groups?",

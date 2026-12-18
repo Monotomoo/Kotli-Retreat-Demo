@@ -2561,7 +2561,7 @@
           "number": "2",
           "theme": "Biciklom",
           "title": "Najbolje od Parenzane",
-          "narrative": "Sat vremena vožnje do Grožnjana, gdje vam podešavamo bicikl, obični ili električni. Zatim 24 km starom prugom, kroz tunele i preko vijadukata, do doline Mirne i dalje prema Motovunu.",
+          "narrative": "Sat vremena kombijem do Grožnjana, gradića umjetnika i galerija na brežuljku, gdje ima vremena za kratku šetnju prije nego što vam podesimo bicikl, obični ili električni. Zatim 24 km starom prugom, kroz tunele i preko vijadukata, do doline Mirne i dalje prema Motovunu.",
           "schedule": [
             {
               "time": "09:00",
@@ -2569,10 +2569,14 @@
             },
             {
               "time": "10:00",
-              "text": "Podešavanje bicikala u Grožnjanu"
+              "text": "Šetnja Grožnjanom, gradićem umjetnika"
             },
             {
               "time": "10:30",
+              "text": "Podešavanje bicikala i kaciga"
+            },
+            {
+              "time": "11:00",
               "text": "Vožnja Parenzanom do Motovuna (24 km)"
             },
             {
@@ -2580,7 +2584,7 @@
               "text": "Ručak usput"
             },
             {
-              "time": "16:00",
+              "time": "16:30",
               "text": "Kombijem natrag u Kotle"
             },
             {
@@ -2599,19 +2603,23 @@
           "number": "3",
           "theme": "Pješice",
           "title": "Čarolija 7 slapova",
-          "narrative": "Ravno s kućnog praga: označena kružna staza kreće iz Kotli, prolazi uz sedam slapova i vraća vas u selo.",
+          "narrative": "Ravno s kućnog praga: označena kružna staza kreće iz Kotli, prolazi uz sedam slapova, s piknikom uz jedan od njih, i vraća vas u selo.",
           "schedule": [
             {
-              "time": "09:00",
+              "time": "08:30",
               "text": "Doručak na terasi"
             },
             {
-              "time": "10:00",
+              "time": "09:30",
               "text": "Staza sedam slapova (kružno, 13,6 km)"
             },
             {
-              "time": "14:00",
-              "text": "Ručak"
+              "time": "12:30",
+              "text": "Piknik uz slap"
+            },
+            {
+              "time": "15:00",
+              "text": "Povratak u Kotle, slobodno vrijeme"
             },
             {
               "time": "19:30",
@@ -2620,7 +2628,7 @@
           ],
           "meals": [
             "Doručak",
-            "Ručak",
+            "Piknik",
             "Večera"
           ],
           "host": ""
@@ -2628,20 +2636,25 @@
         {
           "number": "4",
           "theme": "Odlazak",
-          "title": "Posljednje jutro uz rijeku",
-          "narrative": "Doručak na terasi i put kući.",
+          "title": "Hum na putu kući",
+          "narrative": "Doručak na terasi, a zatim kratko zaustavljanje u Humu, poznatom kao najmanji grad na svijetu: šetnja kamenim uličicama i, za one koji ne voze, čašica biske, domaće rakije od imele.",
           "schedule": [
             {
               "time": "09:00",
               "text": "Doručak na terasi"
             },
             {
-              "time": "11:00",
+              "time": "10:30",
               "text": "Odjava"
+            },
+            {
+              "time": "11:00",
+              "text": "Hum: kratka šetnja i degustacija biske"
             }
           ],
           "meals": [
-            "Doručak"
+            "Doručak",
+            "Degustacija biske"
           ],
           "host": ""
         }
@@ -2663,9 +2676,11 @@
           "includes": [
             "3 noći u kamenim kućama s bazenom i kaminom",
             "Doručak i ručak te večera u lokalnim restoranima",
-            "Obični bicikl ili e-bicikl za dan na Parenzani",
+            "Obični bicikl ili e-bicikl, s kacigom",
             "Prijevoz na dan vožnje biciklom i do restorana",
             "Staza sedam slapova iz Kotli",
+            "Piknik uz slap",
+            "Hum i degustacija biske",
             "S vodičem ili samostalno"
           ],
           "cta": "Pošaljite upit",
@@ -2708,17 +2723,20 @@
       "yes": [
         "3 noći u kamenim kućama (80–140 m²) s bazenom i kaminom",
         "Doručak i ručak te večera u lokalnim restoranima",
-        "Obični bicikl ili e-bicikl, podešen za vas",
+        "Obični bicikl ili e-bicikl, podešen za vas, s kacigom i priborom za popravak",
         "Prijevoz do Grožnjana i povratak iz Motovuna",
         "Prijevoz do restorana i natrag, 2. i 3. dan",
         "Staza sedam slapova, s polaskom iz Kotli",
-        "S vodičem ili samostalno, kako želite"
+        "Piknik uz slap 3. dan",
+        "Šetnja Humom i degustacija biske 4. dan",
+        "S vodičem ili samostalno, kako želite",
+        "Broj telefona koji možete nazvati oba dana, i ako idete bez vodiča"
       ],
       "no": [
         "Dolazak do Kotli (auto, let, vlak)",
         "Vino uz obroke",
         "Planinarska obuća i biciklistička odjeća",
-        "Putno osiguranje od otkaza (preporučeno)",
+        "Putno osiguranje, osiguranje od nezgode i otkaza (preporučeno)",
         "Osobni troškovi i napojnice"
       ]
     },
@@ -2789,6 +2807,10 @@
           "a": "Kako želite. Javite nam pri rezervaciji i pripremit ćemo prave bicikle."
         },
         {
+          "q": "Što ako se bicikl pokvari?",
+          "a": "Sa sobom imate pribor za popravak i broj koji možete nazvati. Ako se kvar ne može popraviti na licu mjesta, dolazimo po vas kombijem."
+        },
+        {
           "q": "S vodičem ili sami?",
           "a": "Moguće je oboje. S lokalnim vodičem ili samostalno, uz isplanirane rute i dogovoren prijevoz."
         },
@@ -2798,7 +2820,7 @@
         },
         {
           "q": "Što ako pada kiša?",
-          "a": "Možemo zamijeniti ta dva dana ili skratiti rutu."
+          "a": "Možemo zamijeniti ta dva dana ili skratiti rutu. Nakon jake kiše staza uz vodu može biti skliska, pa to jutro odlučujemo zajedno s vama."
         },
         {
           "q": "Mogu li rezervirati parovi ili samo grupe?",
