@@ -2661,9 +2661,9 @@
           "minNote": "Couples, friends and groups",
           "includes": [
             "3 nights in stone houses with pool & fireplace",
-            "Breakfast, lunch and dinner at local restaurants + house wine",
+            "Breakfast and lunch, plus dinner at local restaurants",
             "Normal bike or e-bike for the Parenzana day",
-            "Transfers for the bike day",
+            "Transfers for the bike day and to the restaurants",
             "Trail of Seven Waterfalls from Kotli",
             "Guided or self-guided"
           ],
@@ -2706,14 +2706,16 @@
       "noSubtitle": "Please arrange yourself",
       "yes": [
         "3 nights in stone houses (80–140 m²) with pool & fireplace",
-        "Breakfast, lunch and dinner at local restaurants + house wine and water",
+        "Breakfast and lunch, plus dinner at local restaurants",
         "Normal bike or e-bike, fitted to you",
         "Transfer to Grožnjan and back from Motovun",
+        "Transfer to the restaurants and back on day 2 and day 3",
         "The Trail of Seven Waterfalls, starting in Kotli",
         "Guided or self-guided, as you prefer"
       ],
       "no": [
         "Travel to Kotli (car, flight, train)",
+        "Wine with meals",
         "Walking boots and cycling clothes",
         "Travel cancellation insurance (recommended)",
         "Personal expenses and gratuities"

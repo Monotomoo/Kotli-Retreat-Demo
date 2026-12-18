@@ -2661,9 +2661,9 @@
           "minNote": "Parovi, prijatelji i grupe",
           "includes": [
             "3 noći u kamenim kućama s bazenom i kaminom",
-            "Doručak, ručak i večera u lokalnim restoranima, uz kućno vino",
+            "Doručak i ručak te večera u lokalnim restoranima",
             "Obični bicikl ili e-bicikl za dan na Parenzani",
-            "Prijevoz na dan vožnje biciklom",
+            "Prijevoz na dan vožnje biciklom i do restorana",
             "Staza sedam slapova iz Kotli",
             "S vodičem ili samostalno"
           ],
@@ -2706,14 +2706,16 @@
       "noSubtitle": "Molimo organizirajte sami",
       "yes": [
         "3 noći u kamenim kućama (80–140 m²) s bazenom i kaminom",
-        "Doručak, ručak i večera u lokalnim restoranima, uz kućno vino i vodu",
+        "Doručak i ručak te večera u lokalnim restoranima",
         "Obični bicikl ili e-bicikl, podešen za vas",
         "Prijevoz do Grožnjana i povratak iz Motovuna",
+        "Prijevoz do restorana i natrag, 2. i 3. dan",
         "Staza sedam slapova, s polaskom iz Kotli",
         "S vodičem ili samostalno, kako želite"
       ],
       "no": [
         "Dolazak do Kotli (auto, let, vlak)",
+        "Vino uz obroke",
         "Planinarska obuća i biciklistička odjeća",
         "Putno osiguranje od otkaza (preporučeno)",
         "Osobni troškovi i napojnice"

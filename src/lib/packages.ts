@@ -117,7 +117,8 @@ export const PACKAGES: PackageDef[] = [
     ],
     dayImages: [
       { src: '/images/kotli/terrace.jpg', alt: 'The terrace in Kotli' },
-      { src: '/images/destinations/motovun-a.jpg', alt: 'Motovun above the Parenzana' },
+      // Placeholder: Unsplash stock (unsplash.com/photos/LLioHdQf_78), not taken in Istria. Swap for a real Parenzana photo.
+      { src: '/images/stock/ebike-forest.jpg', alt: 'A rider with an e-bike in the woods' },
       { src: '/images/kotli/river-mill.jpg', alt: 'The Mirna and the waterfalls at Kotli' },
       { src: '/images/kotli-gallery/8-6.jpg', alt: 'A stone house in Kotli in the morning' },
     ],
