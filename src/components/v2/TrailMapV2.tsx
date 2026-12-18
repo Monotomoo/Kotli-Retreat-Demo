@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { motion, AnimatePresence, animate } from 'framer-motion';
 import { ISTRIA_NORTH as BASE } from '@/lib/maps/istria';
 import { PARENZANA } from '@/lib/maps/parenzana';
@@ -44,6 +44,7 @@ function profilePaths(profile: [number, number][]) {
 
 export default function TrailMapV2({ ns, map }: { ns: string; map: TrailMap }) {
   const t = useTranslations(tNs(ns, 'routeMap'));
+  const locale = useLocale();
   const [stageKey, setStageKey] = useState(map.stages[0].key);
   const stage = map.stages.find((s) => s.key === stageKey)!;
   const text = t.raw(`stages.${stageKey}`) as StageText;
@@ -286,7 +287,7 @@ export default function TrailMapV2({ ns, map }: { ns: string; map: TrailMap }) {
               </p>
               <div className="grid grid-cols-3 gap-4 mt-6 pt-6" style={{ borderTop: '1px solid rgba(246,243,236,0.1)' }}>
                 {[
-                  { k: t('stats.distance'), v: `${stage.km}`, unit: 'km' },
+                  { k: t('stats.distance'), v: stage.km.toLocaleString(locale), unit: 'km' },
                   { k: t('stats.climb'), v: `≈ ${stage.climb}`, unit: 'm' },
                   { k: t('stats.highest'), v: `≈ ${stage.highest}`, unit: 'm' },
                 ].map((s) => (

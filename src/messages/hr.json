@@ -788,14 +788,14 @@
           "intro": "The famous Parenzana, the old Trieste–Poreč railway, by normal bike or e-bike: tunnels, viaducts and hilltop towns, in stages made to your level, with a stone house in Kotli every night."
         },
         "hikeBike": {
-          "badge": "Spring – autumn",
+          "badge": "Proljeće – jesen",
           "name": "Hike & Bike",
-          "tagline": "The Parenzana by bike, seven waterfalls on foot.",
-          "length": "4 days · 3 nights",
-          "group": "Couples, friends, groups",
-          "price": "Price on request",
-          "bestFor": "Couples · friends · active teams",
-          "intro": "Four days from Kotli: one day on the famous Parenzana by bike or e-bike, from Grožnjan down to Motovun, and one day on foot on the Trail of Seven Waterfalls, which starts at your door."
+          "tagline": "Parenzana biciklom, sedam slapova pješice.",
+          "length": "4 dana · 3 noći",
+          "group": "Parovi, prijatelji, grupe",
+          "price": "Cijena na upit",
+          "bestFor": "Parovi · prijatelji · aktivni timovi",
+          "intro": "Četiri dana u Kotlima: jedan dan na poznatoj Parenzani biciklom ili e-biciklom, od Grožnjana do Motovuna, i jedan dan pješice Stazom sedam slapova, koja počinje pred vašim vratima."
         }
       },
       "soon": {
@@ -1257,7 +1257,7 @@
             "hiking": "4 days · 3 nights",
             "wine": "5 days · 4 nights",
             "bike": "4 days · 3 nights",
-            "hikeBike": "4 days · 3 nights"
+            "hikeBike": "4 dana · 3 noći"
           }
         },
         {
@@ -1268,7 +1268,7 @@
             "hiking": "Spring and autumn",
             "wine": "All year round",
             "bike": "Spring to autumn",
-            "hikeBike": "Spring to autumn"
+            "hikeBike": "Od proljeća do jeseni"
           }
         },
         {
@@ -1279,7 +1279,7 @@
             "hiking": "Groups of 10–34",
             "wine": "Groups of 10–34",
             "bike": "Couples, friends and groups",
-            "hikeBike": "Couples, friends and groups"
+            "hikeBike": "Parovi, prijatelji i grupe"
           }
         },
         {
@@ -1334,7 +1334,7 @@
             "hiking": "On request",
             "wine": "from €1,190",
             "bike": "On request",
-            "hikeBike": "On request"
+            "hikeBike": "Na upit"
           }
         }
       ]
@@ -2470,335 +2470,339 @@
   },
   "hikeBike": {
     "meta": {
-      "title": "Hike & Bike in Istria — The Parenzana and Seven Waterfalls, 4 Days | Kotli Retreat",
-      "description": "4 days, 3 nights from a stone village in inland Istria: one day on the Parenzana by bike or e-bike, one day on foot on the Trail of Seven Waterfalls from Kotli. Guided or on your own."
+      "title": "Hike & Bike u Istri — Parenzana i sedam slapova, 4 dana | Kotli Retreat",
+      "description": "4 dana i 3 noći u kamenom selu u unutrašnjosti Istre: jedan dan na Parenzani biciklom ili e-biciklom, jedan dan pješice Stazom sedam slapova iz Kotli. S vodičem ili samostalno."
     },
     "hero": {
       "title": "Hike & Bike",
-      "subtitle": "One day on the old railway, one day to seven waterfalls",
-      "poetic": "Tunnels and viaducts on the Parenzana by bike, then a loop on foot past seven waterfalls, starting at your door in Kotli.",
-      "cta": "Plan Your Trip",
-      "ctaSecondary": "What’s Included",
+      "subtitle": "Jedan dan starom prugom, jedan dan do sedam slapova",
+      "poetic": "Biciklom kroz tunele i preko vijadukata Parenzane, a zatim pješice kružnom stazom uz sedam slapova, ravno s vašeg praga u Kotlima.",
+      "cta": "Isplanirajte putovanje",
+      "ctaSecondary": "Što je uključeno",
       "days": "4",
-      "daysLabel": "Days",
-      "allInclusive": "BIKE + HIKE",
-      "price": "Price on request",
-      "pricePer": "per person",
-      "people": "Couples, friends and groups",
-      "season": "Spring to autumn",
+      "daysLabel": "Dana",
+      "allInclusive": "BICIKL + PJEŠICE",
+      "price": "Cijena na upit",
+      "pricePer": "po osobi",
+      "people": "Parovi, prijatelji i grupe",
+      "season": "Proljeće – jesen",
       "hooks": [
-        "The Parenzana by bike or e-bike",
-        "Seven waterfalls from the door",
-        "Guided or on your own",
-        "A stone house every night"
+        "Parenzana biciklom ili e-biciklom",
+        "Sedam slapova s kućnog praga",
+        "S vodičem ili samostalno",
+        "Svaka noć u kamenoj kući"
       ]
     },
     "routeMap": {
-      "label": "The Routes",
-      "title": "Two days, two ways to see inland Istria",
-      "intro": "Day two on the old Parenzana railway, day three on foot from Kotli. Pick a day to see the route.",
-      "mapAlt": "Map of inland Istria with the Parenzana from Grožnjan to Motovun and the Trail of Seven Waterfalls around Kotli",
+      "label": "Rute",
+      "title": "Dva dana, dva načina da upoznate unutrašnjost Istre",
+      "intro": "Drugi dan starom prugom Parenzanom, treći dan pješice iz Kotli. Odaberite dan i pogledajte rutu.",
+      "mapAlt": "Karta unutrašnjosti Istre s Parenzanom od Grožnjana do Motovuna i Stazom sedam slapova oko Kotli",
       "packageName": "Hike & Bike",
       "stages": {
         "bike": {
-          "badge": "Day 2 · By bike",
-          "name": "The Parenzana",
+          "badge": "2. dan · Biciklom",
+          "name": "Parenzana",
           "from": "Grožnjan",
           "to": "Motovun",
-          "text": "The best-known stretch of the old Trieste–Poreč railway: tunnels and viaducts between the hilltop towns, mostly downhill from Grožnjan to the Mirna valley."
+          "text": "Najpoznatija dionica stare pruge Trst – Poreč: tuneli i vijadukti između gradića na brežuljcima, većinom nizbrdo od Grožnjana do doline Mirne."
         },
         "trail": {
-          "badge": "Day 3 · On foot",
-          "name": "Seven Waterfalls",
+          "badge": "3. dan · Pješice",
+          "name": "Sedam slapova",
           "from": "Kotli",
           "to": "Kotli",
-          "text": "The marked Trail of Seven Waterfalls is a loop that starts and ends in Kotli, past falls such as Zelenšćak, Grjok, Mala Peć and Vela peč. Some of them run only after rain."
+          "text": "Označena Staza sedam slapova kružna je staza koja počinje i završava u Kotlima, a vodi uz slapove kao što su Zelenšćak, Grjok, Mala Peć i Vela peč. Neki od njih teku samo nakon kiše."
         }
       },
       "stats": {
-        "distance": "Distance",
-        "climb": "Climbing",
-        "highest": "Highest point"
+        "distance": "Duljina",
+        "climb": "Uspon",
+        "highest": "Najviša točka"
       },
-      "profile": "Height profile",
+      "profile": "Visinski profil",
       "legend": {
-        "route": "Route of the day",
-        "transfer": "Transfer from Kotli",
-        "waterfall": "Waterfall",
-        "base": "Your base"
+        "route": "Ruta dana",
+        "transfer": "Prijevoz iz Kotli",
+        "waterfall": "Slap",
+        "base": "Vaša baza"
       },
-      "cta": "Plan your Hike & Bike",
-      "note": "Distances and climbing are measured on the routes. We can shorten or lengthen either day for your group.",
-      "credit": "Map data © OpenStreetMap contributors"
+      "cta": "Isplanirajte svoj Hike & Bike",
+      "note": "Duljina i uspon izmjereni su na samim rutama. Oba dana možemo skratiti ili produljiti za vašu grupu.",
+      "credit": "Podaci karte © OpenStreetMap contributors"
     },
     "agenda": {
-      "label": "Day by Day",
-      "title": "Four days, one ride, one walk",
-      "dayLabel": "Day",
+      "label": "Dan po dan",
+      "title": "Četiri dana, jedna vožnja, jedna šetnja",
+      "dayLabel": "Dan",
       "days": [
         {
           "number": "1",
-          "theme": "Arrival",
-          "title": "Welcome to Kotli",
-          "narrative": "You arrive in a stone village on the Mirna, settle into your house, and meet the others at the welcome dinner.",
+          "theme": "Dolazak",
+          "title": "Dobro došli u Kotle",
+          "narrative": "Stižete u kameno selo na Mirni, smještate se u svoju kuću, a mi vas dočekujemo večerom.",
           "schedule": [
             {
               "time": "15:00",
-              "text": "Check-in at the stone houses"
+              "text": "Prijava u kamene kuće"
             },
             {
               "time": "19:00",
-              "text": "Welcome dinner"
+              "text": "Večera dobrodošlice"
             }
           ],
           "meals": [
-            "Dinner"
+            "Večera"
           ],
           "host": ""
         },
         {
           "number": "2",
-          "theme": "By Bike",
-          "title": "The Parenzana, Grožnjan to Motovun",
-          "narrative": "A transfer to Grožnjan, bikes fitted for you, normal or electric, and 24 km on the old railway through tunnels and over viaducts, mostly downhill to the Mirna valley below Motovun.",
+          "theme": "Biciklom",
+          "title": "Parenzana, od Grožnjana do Motovuna",
+          "narrative": "Sat vremena vožnje do Grožnjana, gdje vam podešavamo bicikl, obični ili električni. Zatim 24 km starom prugom, kroz tunele i preko vijadukata, do doline Mirne i dalje prema Motovunu.",
           "schedule": [
             {
               "time": "09:00",
-              "text": "Transfer to Grožnjan, bike fitting"
+              "text": "Prijevoz do Grožnjana"
             },
             {
-              "time": "09:30",
-              "text": "Ride on the Parenzana to Motovun (24 km)"
+              "time": "10:00",
+              "text": "Podešavanje bicikala u Grožnjanu"
+            },
+            {
+              "time": "10:30",
+              "text": "Vožnja Parenzanom do Motovuna (24 km)"
             },
             {
               "time": "13:00",
-              "text": "Lunch on the way"
+              "text": "Ručak usput"
             },
             {
               "time": "16:00",
-              "text": "Transfer back to Kotli"
+              "text": "Povratak u Kotle"
             },
             {
               "time": "19:30",
-              "text": "Dinner in Kotli"
+              "text": "Večera u Kotlima"
             }
           ],
           "meals": [
-            "Breakfast",
-            "Lunch",
-            "Dinner"
+            "Doručak",
+            "Ručak",
+            "Večera"
           ],
           "host": ""
         },
         {
           "number": "3",
-          "theme": "On Foot",
-          "title": "The Trail of Seven Waterfalls",
-          "narrative": "No transfer today: the marked loop starts in Kotli and passes seven waterfalls before it brings you back to the village.",
+          "theme": "Pješice",
+          "title": "Staza sedam slapova",
+          "narrative": "Danas nema prijevoza: označena kružna staza kreće iz Kotli, prolazi uz sedam slapova i vraća vas u selo.",
           "schedule": [
             {
               "time": "09:00",
-              "text": "Breakfast on the terrace"
+              "text": "Doručak na terasi"
             },
             {
               "time": "10:00",
-              "text": "Walk the Trail of Seven Waterfalls (13.6 km loop)"
+              "text": "Staza sedam slapova (kružno, 13,6 km)"
             },
             {
               "time": "14:00",
-              "text": "Lunch"
+              "text": "Ručak"
             },
             {
               "time": "19:30",
-              "text": "Farewell dinner"
+              "text": "Oproštajna večera"
             }
           ],
           "meals": [
-            "Breakfast",
-            "Lunch",
-            "Dinner"
+            "Doručak",
+            "Ručak",
+            "Večera"
           ],
           "host": ""
         },
         {
           "number": "4",
-          "theme": "Departure",
-          "title": "A last morning by the river",
-          "narrative": "Breakfast on the terrace and the road home.",
+          "theme": "Odlazak",
+          "title": "Posljednje jutro uz rijeku",
+          "narrative": "Doručak na terasi i put kući.",
           "schedule": [
             {
               "time": "09:00",
-              "text": "Breakfast on the terrace"
+              "text": "Doručak na terasi"
             },
             {
               "time": "11:00",
-              "text": "Check-out"
+              "text": "Odjava"
             }
           ],
           "meals": [
-            "Breakfast"
+            "Doručak"
           ],
           "host": ""
         }
       ]
     },
     "pricing": {
-      "label": "Packages",
-      "title": "Ride one day, walk the next",
+      "label": "Paketi",
+      "title": "Jedan dan biciklom, drugi pješice",
       "subtitle": "",
       "cards": [
         {
           "variant": "standard",
-          "badge": "Spring – autumn",
+          "badge": "Proljeće – jesen",
           "name": "Hike & Bike",
-          "slogan": "The Parenzana by bike, seven waterfalls on foot.",
-          "price": "Price on request",
-          "info": "per person · 4 days / 3 nights",
-          "minNote": "Couples, friends and groups",
+          "slogan": "Parenzana biciklom, sedam slapova pješice.",
+          "price": "Cijena na upit",
+          "info": "po osobi · 4 dana / 3 noći",
+          "minNote": "Parovi, prijatelji i grupe",
           "includes": [
-            "3 nights in stone houses with pool & fireplace",
-            "Breakfast, lunch and dinner + house wine",
-            "Normal bike or e-bike for the Parenzana day",
-            "Transfers for the bike day",
-            "Trail of Seven Waterfalls from Kotli",
-            "Guided or self-guided"
+            "3 noći u kamenim kućama s bazenom i kaminom",
+            "Doručak, ručak i večera uz kućno vino",
+            "Obični bicikl ili e-bicikl za dan na Parenzani",
+            "Prijevoz na dan vožnje biciklom",
+            "Staza sedam slapova iz Kotli",
+            "S vodičem ili samostalno"
           ],
-          "cta": "Send inquiry",
+          "cta": "Pošaljite upit",
           "featured": true
         },
         {
           "variant": "custom",
-          "badge": "Bespoke",
-          "name": "Your Hike & Bike",
-          "slogan": "Shorter, longer, more days — tell us your group.",
-          "price": "Price on request",
-          "info": "based on Hike & Bike",
-          "minNote": "Any group size",
+          "badge": "Po mjeri",
+          "name": "Vaš Hike & Bike",
+          "slogan": "Kraće, dulje ili više dana — recite nam kakva ste grupa.",
+          "price": "Cijena na upit",
+          "info": "na temelju paketa Hike & Bike",
+          "minNote": "Grupa bilo koje veličine",
           "steps": [
-            "Tell us who’s coming and how active you are",
-            "We adapt the ride and the walk",
-            "You ride and walk, we handle the rest"
+            "Recite nam tko dolazi i koliko ste aktivni",
+            "Prilagođavamo vožnju i šetnju",
+            "Vi vozite i hodate, mi brinemo o ostalom"
           ],
           "tags": [
-            "Couples",
-            "Friends",
-            "Clubs",
-            "Company teams",
-            "E-bikes"
+            "Parovi",
+            "Prijatelji",
+            "Klubovi",
+            "Timovi tvrtki",
+            "E-bicikli"
           ],
-          "cta": "Start the conversation",
+          "cta": "Javite nam se",
           "featured": false
         }
       ],
-      "footerNote": "Prices per person. Own arrival to Kotli. Both days can be guided by a local guide or done on your own with the route and transfers arranged."
+      "footerNote": "Cijene po osobi. Dolazak do Kotli u vlastitom aranžmanu. Oba dana možete proći s lokalnim vodičem ili samostalno, uz dogovorenu rutu i prijevoz."
     },
     "includes": {
-      "label": "What’s Included",
-      "title": "You ride and walk, we handle the rest",
-      "subtitle": "The house, the meals, the bikes and the transfers. What isn’t included is listed below.",
-      "yesTitle": "Included",
-      "yesSubtitle": "Everything in Hike & Bike",
-      "noTitle": "Not Included",
-      "noSubtitle": "Please arrange yourself",
+      "label": "Što je uključeno",
+      "title": "Vi vozite i hodate, mi brinemo o ostalom",
+      "subtitle": "Kuća, obroci, bicikli i prijevoz. Što nije uključeno, navedeno je ispod.",
+      "yesTitle": "Uključeno",
+      "yesSubtitle": "Sve u paketu Hike & Bike",
+      "noTitle": "Nije uključeno",
+      "noSubtitle": "Molimo organizirajte sami",
       "yes": [
-        "3 nights in stone houses (80–140 m²) with pool & fireplace",
-        "Breakfast, lunch and dinner + house wine and water",
-        "Normal bike or e-bike, fitted to you",
-        "Transfer to Grožnjan and back from Motovun",
-        "The Trail of Seven Waterfalls, starting in Kotli",
-        "Guided or self-guided, as you prefer"
+        "3 noći u kamenim kućama (80–140 m²) s bazenom i kaminom",
+        "Doručak, ručak i večera uz kućno vino i vodu",
+        "Obični bicikl ili e-bicikl, podešen za vas",
+        "Prijevoz do Grožnjana i povratak iz Motovuna",
+        "Staza sedam slapova, s polaskom iz Kotli",
+        "S vodičem ili samostalno, kako želite"
       ],
       "no": [
-        "Travel to Kotli (car, flight, train)",
-        "Walking boots, cycling clothes and helmet",
-        "Travel cancellation insurance (recommended)",
-        "Personal expenses and gratuities"
+        "Dolazak do Kotli (auto, let, vlak)",
+        "Planinarska obuća i biciklistička odjeća",
+        "Putno osiguranje od otkaza (preporučeno)",
+        "Osobni troškovi i napojnice"
       ]
     },
     "accommodation": {
-      "label": "Your Base",
-      "title": "Stone Houses in Kotli",
-      "subtitle": "A restored stone village on the Mirna, a short drive from the Parenzana.",
-      "intro": "Kotli is a tiny stone village in the heart of Istria, where the Mirna river cascades into the basin-shaped hollows that gave the place its name. After a day on the bike you come back to your own stone house, a pool in summer and a fire in the cooler months.",
+      "label": "Vaša baza",
+      "title": "Kamene kuće u Kotlima",
+      "subtitle": "Obnovljeno kameno selo na Mirni. Staza sedam slapova počinje ovdje.",
+      "intro": "Kotli su malo kameno selo u srcu Istre, tamo gdje rijeka Mirna pada u slapovima i urezuje kotlaste udubine po kojima je selo dobilo ime. Nakon dana na biciklu ili na stazi vraćate se u svoju kamenu kuću, ljeti uz bazen, a u hladnijim mjesecima uz vatru.",
       "features": [
         {
           "icon": "house",
-          "title": "8 Stone Houses",
-          "text": "80–140 m² houses with living room, kitchen, bedroom and bathroom. For 2–5 guests. Fireplace, Wi-Fi, private parking."
+          "title": "8 kamenih kuća",
+          "text": "Kuće od 80–140 m² s dnevnim boravkom, kuhinjom, spavaćom sobom i kupaonicom. Za 2–5 osoba. Kamin, Wi-Fi, vlastiti parking."
         },
         {
           "icon": "fire",
-          "title": "Pool and Fireplace",
-          "text": "A pool for summer evenings and a fireplace in every house for the cooler months."
+          "title": "Bazen i kamin",
+          "text": "Bazen za ljetne večeri i kamin u svakoj kući za hladnije mjesece."
         },
         {
           "icon": "pet",
-          "title": "Dogs Welcome",
-          "text": "Dogs are welcome in the houses (€10/day)."
+          "title": "Psi su dobrodošli",
+          "text": "Psi su dobrodošli u kućama (€10/dan)."
         },
         {
           "icon": "location",
-          "title": "Getting There",
-          "text": "Pula Airport 1h · Trieste 1.5h · Ljubljana 2h · Munich 5h · Vienna 5h. Airport transfers on request."
+          "title": "Dolazak",
+          "text": "Zračna luka Pula 1h · Trst 1,5h · Ljubljana 2h · München 5h · Beč 5h. Transfer iz zračne luke na upit."
         }
       ]
     },
     "why": {
-      "label": "Why Hike & Bike",
-      "title": "Inland Istria, on two wheels and on foot",
+      "label": "Zašto Hike & Bike",
+      "title": "Unutrašnjost Istre, na dva kotača i pješice",
       "points": [
         {
-          "title": "An Old Railway",
-          "text": "From 1902 to 1935 a narrow-gauge train ran 123 km from Trieste to Poreč. Today the line is a trail through Italy, Slovenia and Croatia."
+          "title": "Stara pruga",
+          "text": "Od 1902. do 1935. uskotračni vlak vozio je 123 km od Trsta do Poreča. Danas je pruga staza kroz Italiju, Sloveniju i Hrvatsku."
         },
         {
-          "title": "Mostly Downhill",
-          "text": "From Grožnjan the line drops toward the Mirna valley, through tunnels and over viaducts. With an e-bike, anyone can ride it."
+          "title": "Većinom nizbrdo",
+          "text": "Od Grožnjana se pruga spušta u dolinu Mirne, kroz tunele i preko vijadukata. Jedini dulji uspon dolazi na kraju, prema Motovunu, a s e-biciklom je lakši."
         },
         {
-          "title": "Seven Waterfalls at the Door",
-          "text": "The Trail of Seven Waterfalls starts in Kotli. The walking day needs no transfer at all."
+          "title": "Sedam slapova pred vratima",
+          "text": "Staza sedam slapova počinje u Kotlima. Za dan pješačenja prijevoz uopće nije potreban."
         },
         {
-          "title": "Guided or On Your Own",
-          "text": "Ride and walk with a local guide, or on your own with the routes and transfers arranged."
+          "title": "S vodičem ili samostalno",
+          "text": "Vozite i hodajte s lokalnim vodičem ili sami, uz dogovorene rute i prijevoz."
         },
         {
-          "title": "Back to a Stone House",
-          "text": "Every evening ends in Kotli, with dinner at a long table and a house of your own."
+          "title": "Povratak u kamenu kuću",
+          "text": "Svaka večer završava u Kotlima, večerom za dugim stolom i u vlastitoj kući."
         }
       ]
     },
     "faq": {
-      "label": "FAQ",
-      "title": "Questions about Hike & Bike",
+      "label": "Česta pitanja",
+      "title": "Pitanja o paketu Hike & Bike",
       "items": [
         {
-          "q": "How fit do we need to be?",
-          "a": "The bike day is 24 km, mostly downhill, and easy on an e-bike. The walk is a 13.6 km loop with some climbs. Anyone who walks and rides now and then will be fine, and we can shorten either day."
+          "q": "Koliko moramo biti u formi?",
+          "a": "Vožnja je duga 24 km, većinom nizbrdo, s usponom na kraju. Pješački dan kružna je staza od 13,6 km s oko 330 m uspona. Ako povremeno hodate i vozite bicikl, bit će vam u redu, a oba dana možemo i skratiti."
         },
         {
-          "q": "Normal bike or e-bike?",
-          "a": "Both are available. Tell us when you book and we’ll have the right bikes ready."
+          "q": "Obični bicikl ili e-bicikl?",
+          "a": "Kako želite. Javite nam pri rezervaciji i pripremit ćemo prave bicikle."
         },
         {
-          "q": "Guided or on our own?",
-          "a": "Both. With a local guide, or on your own with the routes planned and the transfers arranged."
+          "q": "S vodičem ili sami?",
+          "a": "Moguće je oboje. S lokalnim vodičem ili samostalno, uz isplanirane rute i dogovoren prijevoz."
         },
         {
-          "q": "Will the waterfalls have water?",
-          "a": "Some of the falls run only after rain. They are at their fullest in spring and after autumn rain."
+          "q": "Hoće li u slapovima biti vode?",
+          "a": "Neki slapovi teku samo nakon kiše. Najpuniji su u proljeće i nakon jesenskih kiša."
         },
         {
-          "q": "What if it rains?",
-          "a": "We swap the days, or replace a day with a shorter ride, a walk to a hilltop town or a winery."
+          "q": "Što ako pada kiša?",
+          "a": "Možemo zamijeniti ta dva dana ili skratiti rutu."
         },
         {
-          "q": "Can couples book, or only groups?",
-          "a": "Both. Write to us with your dates and your group."
+          "q": "Mogu li rezervirati parovi ili samo grupe?",
+          "a": "Mogu i jedni i drugi. Pišite nam s terminom i brojem osoba."
         }
       ]
     },
-    "stickyMobile": "Plan Your Hike & Bike — Send Inquiry"
+    "stickyMobile": "Isplanirajte Hike & Bike — pošaljite upit"
   }
 }

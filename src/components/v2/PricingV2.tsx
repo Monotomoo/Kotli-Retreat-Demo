@@ -80,7 +80,7 @@ export default function PricingV2({ ns = '' }: { ns?: string } = {}) {
         </motion.div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-7 mt-12 items-stretch">
+        <div className={`grid grid-cols-1 ${cards.length === 2 ? 'lg:grid-cols-2' : 'lg:grid-cols-3'} gap-6 lg:gap-7 mt-12 items-stretch`}>
           {cards.map((card, i) => {
             const featured = card.featured;
             return (

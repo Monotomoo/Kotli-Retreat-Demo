@@ -2540,7 +2540,7 @@
           "number": "1",
           "theme": "Arrival",
           "title": "Welcome to Kotli",
-          "narrative": "You arrive in a stone village on the Mirna, settle into your house, and meet the others at the welcome dinner.",
+          "narrative": "You arrive in a stone village on the Mirna, settle into your house, and we welcome you with dinner.",
           "schedule": [
             {
               "time": "15:00",
@@ -2560,14 +2560,18 @@
           "number": "2",
           "theme": "By Bike",
           "title": "The Parenzana, Grožnjan to Motovun",
-          "narrative": "A transfer to Grožnjan, bikes fitted for you, normal or electric, and 24 km on the old railway through tunnels and over viaducts, mostly downhill to the Mirna valley below Motovun.",
+          "narrative": "An hour’s drive to Grožnjan, where your bike is fitted, normal or electric. Then 24 km on the old railway, through tunnels and over viaducts, down to the Mirna valley and on to Motovun.",
           "schedule": [
             {
               "time": "09:00",
-              "text": "Transfer to Grožnjan, bike fitting"
+              "text": "Transfer to Grožnjan"
             },
             {
-              "time": "09:30",
+              "time": "10:00",
+              "text": "Bike fitting in Grožnjan"
+            },
+            {
+              "time": "10:30",
               "text": "Ride on the Parenzana to Motovun (24 km)"
             },
             {
@@ -2710,7 +2714,7 @@
       ],
       "no": [
         "Travel to Kotli (car, flight, train)",
-        "Walking boots, cycling clothes and helmet",
+        "Walking boots and cycling clothes",
         "Travel cancellation insurance (recommended)",
         "Personal expenses and gratuities"
       ]
@@ -2718,8 +2722,8 @@
     "accommodation": {
       "label": "Your Base",
       "title": "Stone Houses in Kotli",
-      "subtitle": "A restored stone village on the Mirna, a short drive from the Parenzana.",
-      "intro": "Kotli is a tiny stone village in the heart of Istria, where the Mirna river cascades into the basin-shaped hollows that gave the place its name. After a day on the bike you come back to your own stone house, a pool in summer and a fire in the cooler months.",
+      "subtitle": "A restored stone village on the Mirna. The waterfall trail starts here.",
+      "intro": "Kotli is a tiny stone village in the heart of Istria, where the Mirna river cascades into the basin-shaped hollows that gave the place its name. After a day on the bike or on the trail you come back to your own stone house, a pool in summer and a fire in the cooler months.",
       "features": [
         {
           "icon": "house",
@@ -2753,7 +2757,7 @@
         },
         {
           "title": "Mostly Downhill",
-          "text": "From Grožnjan the line drops toward the Mirna valley, through tunnels and over viaducts. With an e-bike, anyone can ride it."
+          "text": "From Grožnjan the line drops to the Mirna valley, through tunnels and over viaducts. The one longer climb comes at the end, toward Motovun, and an e-bike makes it easier."
         },
         {
           "title": "Seven Waterfalls at the Door",
@@ -2775,11 +2779,11 @@
       "items": [
         {
           "q": "How fit do we need to be?",
-          "a": "The bike day is 24 km, mostly downhill, and easy on an e-bike. The walk is a 13.6 km loop with some climbs. Anyone who walks and rides now and then will be fine, and we can shorten either day."
+          "a": "The bike day is 24 km, mostly downhill, with a climb at the end. The walk is a 13.6 km loop with about 330 m of climbing. If you walk and ride now and then, you’ll be fine, and we can shorten either day."
         },
         {
           "q": "Normal bike or e-bike?",
-          "a": "Both are available. Tell us when you book and we’ll have the right bikes ready."
+          "a": "Whichever you prefer. Tell us when you book and we’ll have the right bikes ready."
         },
         {
           "q": "Guided or on our own?",
@@ -2791,7 +2795,7 @@
         },
         {
           "q": "What if it rains?",
-          "a": "We swap the days, or replace a day with a shorter ride, a walk to a hilltop town or a winery."
+          "a": "We can swap the two days, or shorten a route."
         },
         {
           "q": "Can couples book, or only groups?",
